@@ -25,6 +25,18 @@ const ROOT = path.resolve(__dirname, "..");
 const DOMAIN = "https://bx.media";
 const ENTITY = "BX Media Automotive";
 const ORG_ID = `${DOMAIN}/#org`;
+const GA_ID = "G-270WNZ11M3"; // Google Analytics 4
+
+// Standard gtag.js snippet, placed first in every page's <head>.
+const gaSnippet = () => `  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', '${GA_ID}');
+  </script>`;
 
 const read = (p) => fs.readFileSync(path.join(ROOT, p), "utf8");
 const write = (p, s) => {
@@ -135,6 +147,7 @@ function head({ title, description, canonical, image, ogType = "website", robots
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
+${gaSnippet()}
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>${esc(title)}</title>
@@ -1519,6 +1532,7 @@ function injectBlock(html, name, content) {
 
 function buildHome() {
   let html = read("index.html");
+  html = injectBlock(html, "GA", gaSnippet());
   html = injectBlock(html, "JSONLD", "  " + jsonLd(homeGraph()));
   html = injectBlock(html, "PROJECTS", projects.filter((p) => p.featured).map((p, i) => projectCard(p, i, "")).join("\n"));
   html = injectBlock(html, "INDUSTRIES", industriesSection());
