@@ -1,0 +1,4 @@
+# Local secrets (OpenAI API key for tools/translate-ar.js)
+.env
+.env.*
+.DS_Store

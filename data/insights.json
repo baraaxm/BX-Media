@@ -1,0 +1,307 @@
+{
+  "hub": {
+    "title": "Automotive Marketing Insights for Saudi Arabia",
+    "h1": "Insights",
+    "lead": "Data, playbooks and lessons from the shoots and campaigns we run for car care centres, dealerships and automotive brands in Saudi Arabia and the GCC.",
+    "metaDescription": "Guides and data on automotive marketing in Saudi Arabia: car care and detailing marketing, paid ads creative, lead follow-up, dealership and launch campaigns."
+  },
+  "categories": {
+    "car-care": "Car Care Growth",
+    "paid-ads": "Paid Ads & Creative",
+    "data": "Data & Research",
+    "brands": "Dealerships & Brands"
+  },
+  "articles": [
+    {
+      "slug": "car-detailing-marketing-riyadh",
+      "category": "car-care",
+      "title": "Car Detailing Marketing in Riyadh: The 2026 Playbook for PPF, Ceramic and Tint Centres",
+      "h1": "How to Market a Car Detailing Centre in Riyadh: The 2026 Playbook",
+      "metaDescription": "A practical guide for detailing, PPF, ceramic coating and tint centres in Riyadh and Saudi Arabia: platforms, creative, paid ads, lead follow-up and budgets.",
+      "dek": "Premium car care is a considered purchase. People watch for weeks before they book a full-body PPF or a ceramic package. Here is how we help centres in Riyadh turn that attention into booked jobs.",
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "image": "assets/Projects/feynlab0001.jpg",
+      "takeaways": [
+        "Saudi car owners discover detailing centres on TikTok, Snapchat, YouTube and Instagram, compare on Google, and book on WhatsApp.",
+        "AI-run ad platforms now pick the audience from the ad itself, so most of the work is making the right videos, not choosing interests.",
+        "Premium jobs rarely close on the first click. Plan two to six weeks of follow-up with videos that answer price, process and warranty questions.",
+        "Judge your marketing by cost per booked job, not cost per lead."
+      ],
+      "faqs": [
+        [
+          "What is the best platform to advertise a detailing centre in Riyadh?",
+          "Most Riyadh detailing centres get the best results from Snapchat and TikTok for reach, Instagram as the portfolio buyers check, and Google Search for people already looking for PPF or ceramic coating. WhatsApp is where most bookings close, so the follow-up there matters as much as the ads."
+        ],
+        [
+          "How much should a car care centre spend on ads in Saudi Arabia?",
+          "Work backwards from the number of booked jobs you want: divide it by your booking rate, then multiply by your cost per qualified lead. The first four to six weeks of a campaign give you real numbers for both, and the budget should follow cost per booked job from then on."
+        ],
+        [
+          "Why do my ads bring leads that never book?",
+          "Usually because the campaign is optimised for cheap form fills, the form asks no qualifying questions, and there is no follow-up beyond sending a price. Asking for the car, the service and the timing, replying within the hour, and sending useful follow-up videos all raise the booking rate."
+        ],
+        [
+          "How long does it take for a PPF or ceramic lead to book?",
+          "Some book within days, but many premium customers take two to six weeks to compare, check reviews and choose a date. A planned follow-up over that period is what turns those slower leads into bookings."
+        ],
+        [
+          "Should car care ads be in Arabic or English?",
+          "Lead with Arabic for Saudi audiences, written in the words customers actually use, such as نانو سيراميك, حماية الطلاء and عازل حراري. English versions can support it, but translated-from-English creative usually underperforms."
+        ]
+      ],
+      "sources": [
+        ["6Wresearch: Saudi Arabia car window tinting film, PPF and ceramic coating market (January 2026)", "https://www.6wresearch.com/press-release/saudi-arabia-car-window-tinting-film-ppf-and-ceramic-coating-market-is-projected-to-grow-at-a-cagr-of-138-during-2025-2031f"],
+        ["BestSellingCarsBlog: Saudi Arabia full year 2025 (February 2026)", "https://bestsellingcarsblog.com/2026/02/saudi-arabia-full-year-2025-hyundai-accent-snaps-to-spot-toyota-camry-real-leader-highest-volume-in-10-years"],
+        ["BestSellingCarsBlog: Saudi Arabia H1 2026 (August 2026)", "https://bestsellingcarsblog.com/2026/08/saudi-arabia-h1-2026-haval-48-jetour-22-6-islands-of-growth-in-market-off-23-5/"],
+        ["DataReportal: Digital 2027, Saudi Arabia (November 2026)", "https://datareportal.com/reports/digital-2027-saudi-arabia"],
+        ["Meta Engineering: Meta Andromeda, next-gen personalized ads retrieval (December 2024)", "https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/"],
+        ["Harvard Business Review: The Short Life of Online Sales Leads (March 2011)", "https://hbr.org/2011/03/the-short-life-of-online-sales-leads"]
+      ],
+      "related": ["qualified-leads-car-care-crm-follow-up", "creative-is-the-new-targeting", "saudi-social-media-statistics-2026"],
+      "cta": {
+        "heading": "Grow your car care centre with a partner measured on booked jobs",
+        "text": "Creative, paid ads, CRM and follow-up for detailing, PPF, ceramic and tint centres in Riyadh and across Saudi Arabia.",
+        "interest": "performance"
+      }
+    },
+    {
+      "slug": "saudi-social-media-statistics-2026",
+      "category": "data",
+      "title": "Saudi Arabia Social Media Statistics 2026: Platform Reach and How Automotive Brands Use Each",
+      "h1": "Saudi Arabia Social Media Statistics (2026): Which Platforms Reach Car Buyers",
+      "metaDescription": "TikTok, Snapchat, YouTube, Instagram, X and LinkedIn reach in Saudi Arabia (October 2026 data), WhatsApp usage, and how we use each platform for automotive marketing.",
+      "dek": "How many people each platform reaches in Saudi Arabia, which apps Saudis use every month, what changed in a year, and how we use each one for car care centres, dealerships and automotive brands.",
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "image": "assets/Projects/saudistig.jpg",
+      "takeaways": [
+        "TikTok has the largest ad reach in Saudi Arabia (44.8 million adults), followed by YouTube (27.6 million) and Snapchat (26.6 million, 92% of adults).",
+        "WhatsApp is the most-used platform: 86.7% of Saudi internet users use it every month.",
+        "In the year to October 2026, TikTok's ad reach grew 16.0%, LinkedIn's 25.0% and Snapchat's 5.2%, while X fell 10.2%.",
+        "Ad reach is not the same as unique users, so plan budgets on cost per qualified lead, not audience size."
+      ],
+      "faqs": [
+        [
+          "What is the most used social media platform in Saudi Arabia?",
+          "By monthly use, WhatsApp: 86.7% of Saudi internet users used it in the past month (GWI, Q2 2026). By advertising reach, TikTok is the largest, with 44.8 million adults in October 2026."
+        ],
+        [
+          "How many Snapchat users are there in Saudi Arabia?",
+          "Snapchat's advertising reach in Saudi Arabia was 26.6 million in October 2026, equal to 75.4% of the population and 92.0% of adults, according to DataReportal."
+        ],
+        [
+          "How many people use TikTok in Saudi Arabia?",
+          "TikTok reported an advertising reach of 44.8 million adults aged 18 and over in Saudi Arabia in late 2026. The figure is higher than the adult population, because platforms count ad audiences rather than unique people."
+        ],
+        [
+          "Which social media platform is best for car marketing in Saudi Arabia?",
+          "There is no single best platform. For automotive brands we usually lead with TikTok and Snapchat for reach, use YouTube for long-form research content, Instagram as the portfolio, Google Search for high intent, and WhatsApp to close."
+        ],
+        [
+          "How many internet users are there in Saudi Arabia?",
+          "35.0 million in October 2026, or 99% of the 35.3 million population, according to DataReportal's Digital 2027 report."
+        ]
+      ],
+      "sources": [
+        ["DataReportal: Digital 2027, Saudi Arabia (5 November 2026)", "https://datareportal.com/reports/digital-2027-saudi-arabia"],
+        ["Gulf News: Snapchat dominates among Saudi youth, with 90% of users aged 13-34", "https://gulfnews.com/world/gulf/saudi/snapchat-dominates-among-saudi-youth-with-90-of-users-aged-13-34-1.500043687"],
+        ["Google: Introducing AI Mode in Arabic (October 2025)", "https://blog.google/intl/en-mena/product-updates/explore-get-answers/introducing-ai-mode-in-arabic/"]
+      ],
+      "related": ["car-detailing-marketing-riyadh", "creative-is-the-new-targeting", "dealership-marketing-saudi-arabia"],
+      "cta": {
+        "heading": "Plan your platform mix with real numbers",
+        "text": "We'll recommend where your budget should go, based on your business and your customers, not on audience size alone.",
+        "interest": "performance"
+      }
+    },
+    {
+      "slug": "creative-is-the-new-targeting",
+      "category": "paid-ads",
+      "title": "Creative Is the New Targeting: Why the Ad Creative Now Decides Who Sees Your Ad",
+      "h1": "Creative Is the New Targeting: Why We Put 80–90% of the Work Into the Ad Itself",
+      "metaDescription": "Meta Advantage+, TikTok Smart+ and Google's AI campaigns now pick audiences from the ad itself. Why creative is most of the work, and how we build it for automotive brands.",
+      "dek": "Meta, TikTok, Snapchat and Google now use AI to decide who sees your ad, and they decide by reading the ad. Here is why we believe the creative is most of the work, and how we make and test it.",
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "image": "assets/Projects/vip00.png",
+      "takeaways": [
+        "AI ad systems such as Meta's Advantage+ and Andromeda, TikTok Smart+ and Google's Demand Gen choose audiences largely from the ad creative.",
+        "We believe the creative is 80 to 90% of the work in a paid campaign. If it is good, the platforms find the audience.",
+        "Diversify by angle, format and buyer. A new colour or button on the same video is not a new concept.",
+        "Send qualified and booked events back to the ad platforms so the AI learns what a real buyer looks like."
+      ],
+      "faqs": [
+        [
+          "What does 'creative is the new targeting' mean?",
+          "It means the ad platforms' AI now decides who sees an ad mostly by analysing the ad itself, its visuals, words and early engagement, rather than by the interests or audiences the advertiser selects. The creative effectively chooses the audience."
+        ],
+        [
+          "Does audience targeting still matter on Meta and TikTok?",
+          "Location, language and exclusions still matter, and so do the conversion signals you send back. But narrow interest targeting matters far less than it did. Meta's guidance for Advantage+ campaigns is to diversify creative rather than narrow the audience."
+        ],
+        [
+          "How many ad creatives should we test each month?",
+          "Enough genuinely different concepts for the platform to find several audiences. For most automotive accounts we plan a monthly batch across different angles, formats and buyer types, and refresh before performance fades."
+        ],
+        [
+          "Why do you say creative is 80 to 90% of the work?",
+          "Because the platforms now automate most of what used to separate good campaigns from bad ones: bidding, placements and audience selection. What is left in the advertiser's hands is mainly the creative and the quality of the conversion signal. Nielsen research has long found creative to be the biggest single driver of advertising sales lift."
+        ]
+      ],
+      "sources": [
+        ["Meta Engineering: Meta Andromeda, next-gen personalized ads retrieval (December 2024)", "https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/"],
+        ["TikTok for Business: How to build campaigns your way with Smart+", "https://ads.tiktok.com/business/blog/smart-plus-ai-performance-solution"],
+        ["Google Ads Help: Creative Excellence Guide for Demand Gen campaigns", "https://support.google.com/google-ads/answer/14733311"],
+        ["Nielsen: When it comes to advertising effectiveness, what is key? (October 2017)", "https://www.nielsen.com/insights/2017/when-it-comes-to-advertising-effectiveness-what-is-key/"],
+        ["MarketingCharts: Creative quality has biggest impact on ad effectiveness", "https://www.marketingcharts.com/television-80662"]
+      ],
+      "related": ["qualified-leads-car-care-crm-follow-up", "car-detailing-marketing-riyadh", "saudi-social-media-statistics-2026"],
+      "cta": {
+        "heading": "Creative and performance, under one roof",
+        "text": "Our automotive crew shoots the ads, and our performance team runs and tests them. Tell us what you're selling.",
+        "interest": "performance"
+      }
+    },
+    {
+      "slug": "qualified-leads-car-care-crm-follow-up",
+      "category": "car-care",
+      "title": "Qualified Leads, Not Cheap Leads: The Funnel, CRM and Follow-Up System for Premium Car Care",
+      "h1": "Qualified Leads, Not Cheap Leads: How We Turn Ad Enquiries Into Booked Jobs",
+      "metaDescription": "Why cheap leads fail for premium car care, and the system we set up instead: qualifying forms, CRM, dashboards, WhatsApp follow-up and bottom-of-funnel videos that convert buyers weeks later.",
+      "dek": "Hundreds of cheap leads and no bookings is the most common story we hear from car care centres. This is the system we set up to fix it: qualification, CRM, dashboards and follow-up content that keeps working for weeks.",
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "image": "assets/Projects/fix-auto.jpg",
+      "takeaways": [
+        "A cheap lead that never books is the most expensive lead you can buy. Measure cost per qualified lead and cost per booked job.",
+        "Agree on what a qualified lead is (car, service, timing, location, reachable) before spending on ads.",
+        "Reply within the hour: research in Harvard Business Review found it makes qualifying a lead nearly seven times more likely.",
+        "Premium buyers need two to six weeks and the right information. A library of follow-up videos raises the total conversion rate."
+      ],
+      "faqs": [
+        [
+          "What is a qualified lead for a car care centre?",
+          "A lead with a real car (make, model and year), a real service in mind, a timeframe, a location you can serve, and who answers when you contact them. Agreeing this definition up front lets ads, sales and reporting all aim at the same thing."
+        ],
+        [
+          "Do you set up the CRM and dashboards?",
+          "Yes. We work in the client's existing CRM or set one up, connect it to the ad accounts, and build a dashboard that shows spend, leads, qualified leads, response time, bookings and cost per booked job by platform and creative."
+        ],
+        [
+          "What is bottom-of-funnel content?",
+          "Content made for people who are already interested and deciding: price explainers, install walkthroughs, product and warranty explainers, comparisons and owner stories. Sales teams send it during follow-up to answer doubts and move the lead to a booking."
+        ],
+        [
+          "How fast should we reply to a lead?",
+          "Within the hour, and faster during working hours if you can. Research published in Harvard Business Review found that firms contacting leads within an hour were nearly seven times more likely to qualify them than firms that waited longer."
+        ],
+        [
+          "Do you follow up with the leads yourselves?",
+          "We set up and run the follow-up system with the client's team: the CRM, reply templates, the follow-up video library, and a weekly review of what booked and what stalled. How the conversations are split between our team and yours is agreed per client."
+        ]
+      ],
+      "sources": [
+        ["Harvard Business Review: The Short Life of Online Sales Leads (March 2011)", "https://hbr.org/2011/03/the-short-life-of-online-sales-leads"],
+        ["DataReportal: Digital 2027, Saudi Arabia (November 2026)", "https://datareportal.com/reports/digital-2027-saudi-arabia"]
+      ],
+      "related": ["car-detailing-marketing-riyadh", "creative-is-the-new-targeting", "dealership-marketing-saudi-arabia"],
+      "cta": {
+        "heading": "Turn enquiries into booked jobs",
+        "text": "We set up the qualification, CRM, dashboards and follow-up content, and stay on the result with your team.",
+        "interest": "performance"
+      }
+    },
+    {
+      "slug": "dealership-marketing-saudi-arabia",
+      "category": "brands",
+      "title": "Car Dealership Marketing in Saudi Arabia: From Model Content to Test Drives",
+      "h1": "Dealership Marketing in Saudi Arabia: Turning Model Content Into Test Drives and Sales",
+      "metaDescription": "How Saudi dealerships and distributors can win in a tighter 2026 market: model content, creator drives, paid social, lead handling and CRM reporting tied to test drives and sales.",
+      "dek": "Fewer buyers, more brands. In 2026 Saudi dealerships win by converting the demand they already create. Here is the content, media and lead-handling system we build for dealer groups and distributors.",
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "image": "assets/Projects/toyotalc3000001.jpg",
+      "takeaways": [
+        "Saudi Arabia sold 857,247 new vehicles in 2025, a ten-year high, but new light-vehicle sales fell 23.5% in the first half of 2026.",
+        "Chinese brands such as Haval (+48%) and Jetour (+22.6%) grew in that falling market, so competition for each buyer is rising.",
+        "Buyers research on YouTube, TikTok and Snapchat and message on WhatsApp before visiting. Content has to cover every stage, including after-sales.",
+        "Measure cost per test drive, show rate and cost per sale by model, connected to the dealer's CRM."
+      ],
+      "faqs": [
+        [
+          "How do car dealerships in Saudi Arabia get more test drives?",
+          "Run model-level campaigns with test drives as the objective, use forms that ask for model, trim, payment method and timing, route click-to-WhatsApp enquiries to the right branch, and follow up with model-specific videos. Track cost per test drive and show rate, not just leads."
+        ],
+        [
+          "What content should a dealership post?",
+          "A mix across the buying journey: model reels and creator drives for discovery, walkarounds and comparisons for consideration, price, finance and stock videos for the decision, delivery-day content, and service and maintenance content for owners."
+        ],
+        [
+          "Do you work with dealer groups and distributors?",
+          "Yes. We produce model content, launch films and creator campaigns for car brands and dealer groups in Saudi Arabia, including work for Abdul Latif Jameel, Theeb and the Hongqi HS3 launch, and can add paid media, CRM routing and dashboards."
+        ],
+        [
+          "How big is the Saudi car market?",
+          "857,247 new vehicles were sold in Saudi Arabia in 2025, up 3.6% and the highest in ten years. In the first half of 2026, new light-vehicle sales fell 23.5% to 313,458 units."
+        ]
+      ],
+      "sources": [
+        ["BestSellingCarsBlog: Saudi Arabia full year 2025 (February 2026)", "https://bestsellingcarsblog.com/2026/02/saudi-arabia-full-year-2025-hyundai-accent-snaps-to-spot-toyota-camry-real-leader-highest-volume-in-10-years"],
+        ["BestSellingCarsBlog: Saudi Arabia H1 2026 (August 2026)", "https://bestsellingcarsblog.com/2026/08/saudi-arabia-h1-2026-haval-48-jetour-22-6-islands-of-growth-in-market-off-23-5/"],
+        ["DataReportal: Digital 2027, Saudi Arabia (November 2026)", "https://datareportal.com/reports/digital-2027-saudi-arabia"]
+      ],
+      "related": ["car-launch-campaign-saudi-arabia-gcc", "creative-is-the-new-targeting", "saudi-social-media-statistics-2026"],
+      "cta": {
+        "heading": "More test drives from the demand you already create",
+        "text": "Model content, creators, paid media and lead handling for dealer groups and distributors in Saudi Arabia.",
+        "interest": "launch"
+      }
+    },
+    {
+      "slug": "car-launch-campaign-saudi-arabia-gcc",
+      "category": "brands",
+      "title": "How to Launch a Car in Saudi Arabia and the GCC: A Campaign Playbook",
+      "h1": "Launching a Car in Saudi Arabia and the GCC: The Campaign Playbook",
+      "metaDescription": "A phase-by-phase launch plan for automotive brands in Saudi Arabia and the GCC: teaser, reveal, creators, test drives and always-on content, with the KPIs for each phase.",
+      "dek": "A launch that works in 2026 is a campaign over months, not one reveal night. Here is the five-phase plan we use with automotive brands entering or growing in Saudi Arabia and the GCC.",
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "image": "assets/Projects/hongqi.png",
+      "takeaways": [
+        "Plan a launch in five phases: prepare, tease, reveal, drive and sustain. Most budgets go to the reveal, but most sales come after it.",
+        "Shoot once and feed every phase: hero film, vertical cutdowns, feature modules and creator footage from the same days.",
+        "Localise rather than translate: Arabic-first scripts, Saudi locations, trusted Saudi creators and the local calendar.",
+        "Switch to test-drive and qualified-enquiry objectives after the reveal, and report cost per sale by model."
+      ],
+      "faqs": [
+        [
+          "How long should a car launch campaign run in Saudi Arabia?",
+          "Plan for about eight weeks of preparation and teasing before the reveal, a launch week, and at least six weeks of test-drive and conversion activity after it, followed by always-on content."
+        ],
+        [
+          "Should a launch use influencers in Saudi Arabia?",
+          "For most brands, yes. Automotive creators with trusted Saudi audiences help new or less familiar brands build credibility quickly. Matching the creator to the model, and keeping production quality consistent with brand content, matters more than follower count."
+        ],
+        [
+          "What is the difference between a Saudi launch and a GCC launch?",
+          "Saudi Arabia is usually the anchor market. GCC markets share language and platforms but differ in habits, pricing and creators, so we keep the same shoot and story and adapt hooks, offers, creators and dialect per market."
+        ],
+        [
+          "What KPIs should a car launch track?",
+          "Reach and video completion at the reveal, registrations of interest during the tease, cost per test drive and show rate after launch, and cost per sale by model once sales data comes in from the distributor's CRM."
+        ]
+      ],
+      "sources": [
+        ["BestSellingCarsBlog: Saudi Arabia H1 2026 (August 2026)", "https://bestsellingcarsblog.com/2026/08/saudi-arabia-h1-2026-haval-48-jetour-22-6-islands-of-growth-in-market-off-23-5/"],
+        ["DataReportal: Digital 2027, Saudi Arabia (November 2026)", "https://datareportal.com/reports/digital-2027-saudi-arabia"]
+      ],
+      "related": ["dealership-marketing-saudi-arabia", "creative-is-the-new-targeting", "saudi-social-media-statistics-2026"],
+      "cta": {
+        "heading": "Planning a launch in Saudi Arabia or the GCC?",
+        "text": "We plan the shoot, the creators, the paid media and the lead handling as one campaign.",
+        "interest": "launch"
+      }
+    }
+  ]
+}

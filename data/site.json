@@ -1,8 +1,8 @@
 {
   "contact": {
     "email": "info@bx.media",
-    "phone": "+966535096137",
-    "phoneDisplay": "+966 53 509 6137",
+    "phone": "+966557969551",
+    "phoneDisplay": "+966 55 796 9551",
     "whatsapp": "966557969551",
     "whatsappDisplay": "+966 55 796 9551",
     "city": "Riyadh",
@@ -234,6 +234,92 @@
         ]
       ],
       "intro": "We pair your brand with the right automotive creators and produce the content ourselves, so it lands with their audience and still looks like your brand."
+    },
+    {
+      "slug": "automotive-performance-marketing",
+      "name": "Paid Ads, Funnels & CRM",
+      "h1": "Paid Ads, Funnels & CRM for Automotive Businesses in Saudi Arabia",
+      "title": "Automotive Performance Marketing in Riyadh: Paid Ads, Funnels & CRM",
+      "metaDescription": "Creative-led paid ads on Snapchat, TikTok, Meta and Google, with qualified lead capture, CRM, dashboards and follow-up content for car care centres, dealerships and automotive brands.",
+      "cardText": "Creative-led paid ads, qualified lead capture, CRM, dashboards and follow-up that turns enquiries into sales.",
+      "answer": "BX Media Automotive runs performance marketing for automotive businesses in Saudi Arabia: creative-led paid campaigns on Snapchat, TikTok, Meta and Google, lead forms that qualify buyers, CRM and dashboard setup, and bottom-of-funnel follow-up videos that help sales teams convert leads into booked jobs, test drives and sales. Because the same team produces the ads, creative is tested and refreshed every month.",
+      "interest": "performance",
+      "includes": [
+        [
+          "Creative-led campaigns",
+          "Ads built around the creative, because AI ad platforms now choose the audience from the ad itself. New concepts every month, shot by our own crew."
+        ],
+        [
+          "Snapchat, TikTok, Meta and Google",
+          "Campaigns on the platforms Saudi car buyers use most, with budgets that follow cost per booked job, not audience size."
+        ],
+        [
+          "Qualified lead capture",
+          "Instant forms and click-to-WhatsApp flows that ask for the car, the service or model, and the timing, so your team calls buyers, not browsers."
+        ],
+        [
+          "CRM and dashboards",
+          "We connect leads to your CRM (or set one up) and build a dashboard from ad spend to booked revenue, by platform and by creative."
+        ],
+        [
+          "Follow-up content library",
+          "Price explainers, walkthroughs, comparisons and owner stories that your sales team sends to undecided leads over the following weeks."
+        ],
+        [
+          "Conversion feedback",
+          "Qualified, booked and sold events sent back to the ad platforms, so their AI learns what a real buyer looks like."
+        ]
+      ],
+      "process": [
+        [
+          "Audit and offer",
+          "We review your numbers, offers, ad accounts and follow-up, and agree what a qualified lead is."
+        ],
+        [
+          "Tracking and CRM",
+          "Pixels, conversion events, CRM pipeline and dashboard, set up before the first riyal is spent."
+        ],
+        [
+          "Creative sprint",
+          "A batch of distinct concepts, shot and edited for each platform."
+        ],
+        [
+          "Launch and learn",
+          "Broad campaigns, fast reads on what works, budget moved to winners."
+        ],
+        [
+          "Nurture and close",
+          "Follow-up library and reply templates in your team's hands, with a weekly review."
+        ],
+        [
+          "Monthly review",
+          "Cost per booked job, what to scale, and the next month's creative brief."
+        ]
+      ],
+      "faqs": [
+        [
+          "Which ad platforms do you run?",
+          "Snapchat, TikTok, Meta (Instagram and Facebook) and Google (Search and YouTube). We choose the mix per business and move budget to whichever brings the lowest cost per booked job."
+        ],
+        [
+          "Do you guarantee a number of leads?",
+          "No. Lead volume is easy to inflate with cheap, unqualified form fills. We agree targets for qualified leads and booked jobs, and report them openly every week."
+        ],
+        [
+          "Who owns the ad accounts and the data?",
+          "We recommend that ad accounts, pixels and the CRM sit under your business, with BX Media as a partner with access. That way your data and history stay with you."
+        ],
+        [
+          "Do you only work with car care centres?",
+          "No. We also run campaigns for dealerships, distributors and automotive brands. The system is the same: creative-led ads, qualified capture, CRM and follow-up, adapted to test drives and sales."
+        ]
+      ],
+      "intro": "Ads that find the right buyers, a system that qualifies them, and follow-up content that turns them into booked jobs and sales. Measured on what you sell, not on clicks.",
+      "insights": [
+        "creative-is-the-new-targeting",
+        "qualified-leads-car-care-crm-follow-up",
+        "saudi-social-media-statistics-2026"
+      ]
     }
   ],
   "industries": [
@@ -258,10 +344,37 @@
         [
           "Showroom and offer content",
           "Monthly content that keeps your models in front of buyers."
+        ],
+        [
+          "Dealer lead handling",
+          "Model-level campaigns, CRM routing to branches and follow-up videos that turn enquiries into test drives."
+        ],
+        [
+          "Regional launch campaigns",
+          "Saudi-first launches that roll out across the GCC: one shoot, localised hooks, creators and offers per market."
         ]
       ],
       "clientNote": "Brands we've worked with include Pagani, Toyota, Abdul Latif Jameel, BYD, Lotus, Lynk & Co, RAM, Volvo, Soueast, Hongqi and Theeb.",
-      "intro": "From the first teaser to always-on showroom content, we help car brands, distributors and dealer groups launch models and keep demand high."
+      "intro": "From the first teaser to always-on showroom content, we help car brands, distributors and dealer groups launch models and keep demand high.",
+      "faqs": [
+        [
+          "Do you work with dealer groups and distributors?",
+          "Yes. We produce launch films, model content and creator campaigns for car brands, distributors and dealer groups in Saudi Arabia, and can run the paid media, CRM routing and dashboards that turn that content into test drives."
+        ],
+        [
+          "Can you run a launch across the GCC?",
+          "Yes. We usually anchor the launch in Saudi Arabia and adapt the same shoot for the UAE, Kuwait, Qatar, Bahrain and Oman, with market-specific hooks, offers and creators."
+        ],
+        [
+          "How do you measure a dealership campaign?",
+          "By cost per qualified enquiry, cost per test drive, show rate and cost per sale by model, connected to the dealer's CRM, not by views alone."
+        ]
+      ],
+      "insights": [
+        "dealership-marketing-saudi-arabia",
+        "car-launch-campaign-saudi-arabia-gcc",
+        "creative-is-the-new-targeting"
+      ]
     },
     {
       "slug": "detailing-and-service-centers",
@@ -287,7 +400,26 @@
         ]
       ],
       "clientNote": "Clients include Feynlab, VIP Quick Service, Fix Auto, Titanium Automotive, Motul, Kumho, Zeetex and TMD Friction.",
-      "intro": "Your finish quality is your best sales pitch. We make reels that show it up close, so new customers trust you before they ever visit."
+      "intro": "Your finish quality is your best sales pitch. We make reels that show it up close, so new customers trust you before they ever visit.",
+      "faqs": [
+        [
+          "Do you only make videos, or run the ads too?",
+          "Both. We film detailing, PPF, ceramic and service content in your centre, and we can run the paid ads, lead qualification, CRM and follow-up as a full growth system. See our car care marketing page for details."
+        ],
+        [
+          "Do you film at our centre?",
+          "Yes. Our crew films on site in Riyadh and across Saudi Arabia, usually in planned shoot days that feed a month of content."
+        ],
+        [
+          "Which cars have you filmed for car care clients?",
+          "Ferrari, Aston Martin, Lamborghini Urus, Bentley, Range Rover, BMW, Nissan Patrol NISMO and Nissan GT-R, among others, for clients such as Feynlab Riyadh, VIP Quick Service and Fix Auto."
+        ]
+      ],
+      "insights": [
+        "car-detailing-marketing-riyadh",
+        "qualified-leads-car-care-crm-follow-up",
+        "saudi-social-media-statistics-2026"
+      ]
     },
     {
       "slug": "motorsport-and-events",
@@ -313,7 +445,11 @@
         ]
       ],
       "clientNote": "Clients include SAMF, ArabGT, Dirab Park, Jameel Motorsport, Albassami and Seven Car Lounge.",
-      "intro": "Championships, drift days, rallies and drive experiences, covered by crews who know where the action happens and how to cut it for every platform."
+      "intro": "Championships, drift days, rallies and drive experiences, covered by crews who know where the action happens and how to cut it for every platform.",
+      "insights": [
+        "saudi-social-media-statistics-2026",
+        "creative-is-the-new-targeting"
+      ]
     }
   ],
   "faqs": [
@@ -346,5 +482,220 @@
     "duration": "PT50S",
     "thumbnail": "https://i.vimeocdn.com/video/2071625340-ac6fbfc4aeb3fbaabad35e9c25731ccecc852c92a7dda49596b9e36feef0c8e2-d_1280x720",
     "description": "BX Media Automotive's 2025 showreel: highlights from launch films, creator collaborations, motorsport coverage and car care showcases across Saudi Arabia."
+  },
+  "carCare": {
+    "path": "car-care-marketing",
+    "eyebrow": "Car Care Growth",
+    "title": "Marketing Agency for Car Care & Detailing Centres in Riyadh",
+    "h1": "Marketing for Car Care & Detailing Centres in Riyadh and Saudi Arabia",
+    "metaDescription": "Paid ads, creative, CRM and follow-up for detailing, PPF, ceramic coating and tint centres in Riyadh and Saudi Arabia. Measured on booked jobs, not likes.",
+    "lead": "Creative that stops the scroll, ads that reach the right car owners, and a follow-up system that turns enquiries into booked PPF, ceramic and tint jobs. We are measured on booked jobs, not likes.",
+    "answer": "BX Media Automotive is a Riyadh-based marketing and production partner for car care centres in Saudi Arabia: detailing studios, paint protection film (PPF), ceramic coating, tint and service centres. We produce the video content in your centre, run creative-led paid ads on Snapchat, TikTok, Instagram and Google, qualify leads with the right questions, set up your CRM and dashboards, and build the follow-up videos your team sends until the customer books.",
+    "problems": [
+      [
+        "Lots of leads, few bookings",
+        "Cheap form fills from people who were never going to pay for PPF or ceramic. We qualify before your team ever calls."
+      ],
+      [
+        "Content that looks like everyone else's",
+        "Phone clips and stock edits don't justify a premium price. Our automotive crew films your work the way it deserves."
+      ],
+      [
+        "Leads go cold on WhatsApp",
+        "A price list and \"any update?\" don't close a SAR 10,000 job. A planned follow-up with useful videos does."
+      ],
+      [
+        "No idea what's really working",
+        "Agency reports full of reach and likes. We report cost per booked job, by platform and by ad."
+      ]
+    ],
+    "system": [
+      [
+        "Creative",
+        "Monthly shoots in your centre and a steady flow of new ad concepts. We believe creative is 80 to 90% of the work."
+      ],
+      [
+        "Paid distribution",
+        "Snapchat, TikTok, Instagram and Google, with broad targeting that lets the creative find the buyers."
+      ],
+      [
+        "Qualified capture",
+        "Forms and WhatsApp flows that ask for the car, the service and the timing."
+      ],
+      [
+        "CRM and dashboards",
+        "Every lead in one pipeline, with response times and bookings visible to you and to us."
+      ],
+      [
+        "Follow-up library",
+        "Price explainers, walkthroughs, warranty and owner-story videos your team sends over two to six weeks."
+      ],
+      [
+        "Monthly review",
+        "What booked, what didn't, and the next month's creative brief, based on real sales data."
+      ]
+    ],
+    "includes": [
+      [
+        "On-site production",
+        "Planned shoot days in your centre: reels, process videos, before-and-afters and long-form walkthroughs."
+      ],
+      [
+        "Ad management",
+        "Campaign setup, creative testing and budget management across Snapchat, TikTok, Meta and Google."
+      ],
+      [
+        "Lead qualification",
+        "Questions that filter for real buyers, plus first-reply templates for WhatsApp."
+      ],
+      [
+        "CRM and dashboard setup",
+        "Your CRM connected to the ad accounts, with a live dashboard from spend to booked revenue."
+      ],
+      [
+        "Bottom-of-funnel content",
+        "The follow-up videos and pages that answer price, process and warranty questions."
+      ],
+      [
+        "Reviews and retention",
+        "Google review requests after delivery, and content that brings customers back for maintenance."
+      ]
+    ],
+    "timeline": [
+      [
+        "Weeks 1–2",
+        "Audit, offers and the definition of a qualified lead. Tracking, CRM and dashboard set up. First shoot day."
+      ],
+      [
+        "Weeks 3–6",
+        "First creative batch live on two or three platforms. Follow-up library and reply templates in your team's hands."
+      ],
+      [
+        "Weeks 7–12",
+        "Budget moved to what books. Second shoot built on the winners. Older leads re-engaged. First full monthly review."
+      ]
+    ],
+    "faqs": [
+      [
+        "We've tried agencies before and got junk leads. Why would this be different?",
+        "Because we don't measure success by leads. We agree what a qualified lead is before launch, ask qualifying questions in every form, send booked-job data back to the ad platforms, and report cost per booked job every week. If leads aren't booking, everyone sees it and we change the creative or the offer."
+      ],
+      [
+        "How much should we spend on ads?",
+        "We work it out backwards from the number of jobs you want each month, your average ticket and your booking rate. The first four to six weeks give real numbers, and the budget then follows cost per booked job. We'll walk you through the maths on a call."
+      ],
+      [
+        "How quickly will we see results?",
+        "Leads usually start within days of launch. Reliable cost and booking numbers take about four to six weeks, and premium jobs such as full PPF often book two to six weeks after the first enquiry. We plan in 90-day cycles so there is enough data to scale what works."
+      ],
+      [
+        "Which platforms work best for detailing centres in Saudi Arabia?",
+        "Usually Snapchat and TikTok for reach, Instagram as your portfolio, Google Search for people already looking for PPF or ceramic, and YouTube for longer explainers. WhatsApp is where most bookings close."
+      ],
+      [
+        "Do you film at our centre?",
+        "Yes. Our automotive crew films on site in Riyadh and across Saudi Arabia, in planned shoot days that feed a month of ads and follow-up content."
+      ],
+      [
+        "Do you handle the follow-up with leads?",
+        "We set up and run the follow-up system with your team: the CRM pipeline, reply templates, the follow-up video library and a weekly review. How conversations are split between our team and yours is agreed with each client."
+      ],
+      [
+        "Who owns the ad accounts, the CRM and the data?",
+        "We recommend that everything sits under your business, with BX Media given access as a partner, so your data and history stay with you."
+      ],
+      [
+        "Is the content in Arabic?",
+        "Yes. We write and voice ads in Arabic for Saudi audiences, using the words customers actually search for, with English versions where they help."
+      ],
+      [
+        "Do you work with centres outside Riyadh?",
+        "Yes. We're based in Riyadh and work with car care businesses across Saudi Arabia and the GCC."
+      ],
+      [
+        "What makes BX Media different from a general marketing agency?",
+        "We only work in automotive, we shoot everything with our own crew, and we run the ads and the follow-up system ourselves. What we learn in the ad account goes straight into the next shoot."
+      ]
+    ],
+    "insights": [
+      "car-detailing-marketing-riyadh",
+      "qualified-leads-car-care-crm-follow-up",
+      "creative-is-the-new-targeting",
+      "saudi-social-media-statistics-2026"
+    ],
+    "interest": "performance"
+  },
+  "results": {
+    "path": "results",
+    "eyebrow": "Results",
+    "title": "Results and How We Partner With Automotive Clients",
+    "h1": "Measured on Results, Not Reach",
+    "metaDescription": "How BX Media Automotive measures success with clients: qualified leads, booked jobs, test drives and sales, with shared dashboards, monthly reviews and creative built from real data.",
+    "lead": "Views and likes are a means, not the goal. With every client we agree what a result is (booked jobs, test drives, qualified enquiries or sales) and build the creative, the media and the follow-up around it.",
+    "answer": "BX Media Automotive works as a growth partner for automotive businesses in Saudi Arabia. Instead of reporting reach and likes, we agree business results with each client, such as qualified leads, booked jobs, test drives and sales, connect the ad accounts to the client's CRM, share a live dashboard, and review results monthly to plan the next round of creative.",
+    "proofNote": "Some of our work you can see publicly. Most of our clients' sales numbers are private, so we share them the right way: on a call, with permission.",
+    "kpis": [
+      [
+        "Cost per qualified lead",
+        "Whether the creative and targeting are bringing in real buyers, not just form fills."
+      ],
+      [
+        "Speed to first response",
+        "Whether enquiries are answered while the buyer is still interested."
+      ],
+      [
+        "Booking or test-drive rate",
+        "How many qualified leads turn into appointments, measured at 7, 30 and 60 days."
+      ],
+      [
+        "Cost per booked job or sale",
+        "The number that decides where the next riyal of budget goes."
+      ],
+      [
+        "Revenue by source",
+        "Which platform and which creative actually produced sales."
+      ],
+      [
+        "Creative hit rate",
+        "How many new concepts beat the account average, so we learn what to make next."
+      ]
+    ],
+    "partnership": [
+      [
+        "Agree the result",
+        "Before launch we define a qualified lead and the business result we're working towards together."
+      ],
+      [
+        "Share one dashboard",
+        "You, your sales team and our team look at the same live numbers, from ad spend to booked revenue."
+      ],
+      [
+        "Work with your sales team",
+        "We hand over the follow-up content and reply templates, and review stalled leads together every week."
+      ],
+      [
+        "Review monthly",
+        "What sold, what didn't, and the next creative brief, built from real customer questions and sales data."
+      ]
+    ],
+    "faqs": [
+      [
+        "Can you guarantee results?",
+        "No honest agency can guarantee sales, because pricing, stock, service and follow-up all play a part. What we commit to is the system, full transparency on the numbers, and changing what isn't working quickly."
+      ],
+      [
+        "Why don't you publish client sales numbers?",
+        "Most of our clients treat their lead and sales data as confidential. We share real campaign results on a call, with the client's permission, and publish case studies when clients agree."
+      ],
+      [
+        "What do you report every month?",
+        "Spend, leads, qualified leads, response time, bookings or test drives, cost per booked job or sale, and which creatives drove them, plus what we'll change next month."
+      ],
+      [
+        "Do you work on retainers or projects?",
+        "Both. Production projects such as launch films are scoped per project. Growth partnerships that include ads, CRM and follow-up are planned in 90-day cycles."
+      ]
+    ],
+    "cases": []
   }
 }

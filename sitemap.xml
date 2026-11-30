@@ -1,83 +1,423 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://bx.media/</loc>
     <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/"/>
   </url>
   <url>
     <loc>https://bx.media/work/</loc>
     <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/work/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/work/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/work/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/work/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/work/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/work/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/work/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/car-care-marketing/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/car-care-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/car-care-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/car-care-marketing/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/car-care-marketing/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/car-care-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/car-care-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/car-care-marketing/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/results/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/results/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/results/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/results/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/results/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/results/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/results/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/results/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/insights/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/insights/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/insights/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/insights/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/insights/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/insights/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/insights/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/insights/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/insights/car-detailing-marketing-riyadh/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/insights/car-detailing-marketing-riyadh/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/insights/car-detailing-marketing-riyadh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/insights/car-detailing-marketing-riyadh/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/insights/car-detailing-marketing-riyadh/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/insights/car-detailing-marketing-riyadh/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/insights/car-detailing-marketing-riyadh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/insights/car-detailing-marketing-riyadh/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/insights/saudi-social-media-statistics-2026/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/insights/saudi-social-media-statistics-2026/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/insights/saudi-social-media-statistics-2026/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/insights/saudi-social-media-statistics-2026/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/insights/saudi-social-media-statistics-2026/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/insights/saudi-social-media-statistics-2026/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/insights/saudi-social-media-statistics-2026/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/insights/saudi-social-media-statistics-2026/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/insights/creative-is-the-new-targeting/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/insights/creative-is-the-new-targeting/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/insights/creative-is-the-new-targeting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/insights/creative-is-the-new-targeting/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/insights/creative-is-the-new-targeting/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/insights/creative-is-the-new-targeting/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/insights/creative-is-the-new-targeting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/insights/creative-is-the-new-targeting/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/insights/qualified-leads-car-care-crm-follow-up/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/insights/qualified-leads-car-care-crm-follow-up/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/insights/qualified-leads-car-care-crm-follow-up/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/insights/qualified-leads-car-care-crm-follow-up/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/insights/qualified-leads-car-care-crm-follow-up/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/insights/qualified-leads-car-care-crm-follow-up/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/insights/qualified-leads-car-care-crm-follow-up/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/insights/qualified-leads-car-care-crm-follow-up/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/insights/dealership-marketing-saudi-arabia/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/insights/dealership-marketing-saudi-arabia/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/insights/dealership-marketing-saudi-arabia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/insights/dealership-marketing-saudi-arabia/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/insights/dealership-marketing-saudi-arabia/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/insights/dealership-marketing-saudi-arabia/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/insights/dealership-marketing-saudi-arabia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/insights/dealership-marketing-saudi-arabia/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/insights/car-launch-campaign-saudi-arabia-gcc/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/insights/car-launch-campaign-saudi-arabia-gcc/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/insights/car-launch-campaign-saudi-arabia-gcc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/insights/car-launch-campaign-saudi-arabia-gcc/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/insights/car-launch-campaign-saudi-arabia-gcc/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/insights/car-launch-campaign-saudi-arabia-gcc/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/insights/car-launch-campaign-saudi-arabia-gcc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/insights/car-launch-campaign-saudi-arabia-gcc/"/>
   </url>
   <url>
     <loc>https://bx.media/services/automotive-video-production/</loc>
     <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/services/automotive-video-production/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/services/automotive-video-production/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/services/automotive-video-production/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/services/automotive-video-production/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/services/automotive-video-production/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/services/automotive-video-production/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/services/automotive-video-production/"/>
   </url>
   <url>
     <loc>https://bx.media/services/automotive-social-media-management/</loc>
     <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/services/automotive-social-media-management/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/services/automotive-social-media-management/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/services/automotive-social-media-management/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/services/automotive-social-media-management/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/services/automotive-social-media-management/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/services/automotive-social-media-management/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/services/automotive-social-media-management/"/>
   </url>
   <url>
     <loc>https://bx.media/services/automotive-influencer-marketing/</loc>
     <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/services/automotive-influencer-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/services/automotive-influencer-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/services/automotive-influencer-marketing/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/services/automotive-influencer-marketing/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/services/automotive-influencer-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/services/automotive-influencer-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/services/automotive-influencer-marketing/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/services/automotive-performance-marketing/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/services/automotive-performance-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/services/automotive-performance-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/services/automotive-performance-marketing/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/services/automotive-performance-marketing/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/services/automotive-performance-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/services/automotive-performance-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/services/automotive-performance-marketing/"/>
   </url>
   <url>
     <loc>https://bx.media/industries/car-brands-and-dealerships/</loc>
     <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/industries/car-brands-and-dealerships/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/industries/car-brands-and-dealerships/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/industries/car-brands-and-dealerships/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/industries/car-brands-and-dealerships/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/industries/car-brands-and-dealerships/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/industries/car-brands-and-dealerships/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/industries/car-brands-and-dealerships/"/>
   </url>
   <url>
     <loc>https://bx.media/industries/detailing-and-service-centers/</loc>
     <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/industries/detailing-and-service-centers/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/industries/detailing-and-service-centers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/industries/detailing-and-service-centers/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/industries/detailing-and-service-centers/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/industries/detailing-and-service-centers/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/industries/detailing-and-service-centers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/industries/detailing-and-service-centers/"/>
   </url>
   <url>
     <loc>https://bx.media/industries/motorsport-and-events/</loc>
     <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/industries/motorsport-and-events/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/industries/motorsport-and-events/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/industries/motorsport-and-events/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/industries/motorsport-and-events/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/industries/motorsport-and-events/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/industries/motorsport-and-events/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/industries/motorsport-and-events/"/>
   </url>
   <url>
     <loc>https://bx.media/work/albassami-seven-car-lounge/</loc>
     <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/work/albassami-seven-car-lounge/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/work/albassami-seven-car-lounge/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/work/albassami-seven-car-lounge/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/work/albassami-seven-car-lounge/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/work/albassami-seven-car-lounge/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/work/albassami-seven-car-lounge/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/work/albassami-seven-car-lounge/"/>
   </url>
   <url>
     <loc>https://bx.media/work/arabgt-samf/</loc>
     <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/work/arabgt-samf/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/work/arabgt-samf/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/work/arabgt-samf/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/work/arabgt-samf/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/work/arabgt-samf/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/work/arabgt-samf/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/work/arabgt-samf/"/>
   </url>
   <url>
     <loc>https://bx.media/work/hongqi-striveme/</loc>
     <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/work/hongqi-striveme/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/work/hongqi-striveme/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/work/hongqi-striveme/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/work/hongqi-striveme/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/work/hongqi-striveme/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/work/hongqi-striveme/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/work/hongqi-striveme/"/>
   </url>
   <url>
     <loc>https://bx.media/work/toyota-lc300-hev-max/</loc>
     <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/work/toyota-lc300-hev-max/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/work/toyota-lc300-hev-max/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/work/toyota-lc300-hev-max/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/work/toyota-lc300-hev-max/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/work/toyota-lc300-hev-max/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/work/toyota-lc300-hev-max/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/work/toyota-lc300-hev-max/"/>
   </url>
   <url>
     <loc>https://bx.media/work/feynlab-riyadh-campaign/</loc>
     <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/work/feynlab-riyadh-campaign/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/work/feynlab-riyadh-campaign/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/work/feynlab-riyadh-campaign/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/work/feynlab-riyadh-campaign/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/work/feynlab-riyadh-campaign/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/work/feynlab-riyadh-campaign/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/work/feynlab-riyadh-campaign/"/>
   </url>
   <url>
     <loc>https://bx.media/work/vip-quick-service/</loc>
     <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/work/vip-quick-service/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/work/vip-quick-service/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/work/vip-quick-service/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/work/vip-quick-service/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/work/vip-quick-service/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/work/vip-quick-service/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/work/vip-quick-service/"/>
   </url>
   <url>
     <loc>https://bx.media/work/saudistig-creator-collaborations/</loc>
     <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/work/saudistig-creator-collaborations/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/work/saudistig-creator-collaborations/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/work/saudistig-creator-collaborations/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/work/saudistig-creator-collaborations/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/work/saudistig-creator-collaborations/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/work/saudistig-creator-collaborations/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/work/saudistig-creator-collaborations/"/>
   </url>
   <url>
     <loc>https://bx.media/work/dirab-drift-open-day/</loc>
     <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/work/dirab-drift-open-day/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/work/dirab-drift-open-day/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/work/dirab-drift-open-day/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/work/dirab-drift-open-day/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/work/dirab-drift-open-day/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/work/dirab-drift-open-day/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/work/dirab-drift-open-day/"/>
   </url>
   <url>
     <loc>https://bx.media/work/theeb-bmw-suhail/</loc>
     <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/work/theeb-bmw-suhail/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/work/theeb-bmw-suhail/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/work/theeb-bmw-suhail/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/work/theeb-bmw-suhail/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/work/theeb-bmw-suhail/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/work/theeb-bmw-suhail/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/work/theeb-bmw-suhail/"/>
   </url>
   <url>
     <loc>https://bx.media/work/fix-auto/</loc>
     <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/work/fix-auto/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/work/fix-auto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/work/fix-auto/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/work/fix-auto/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/work/fix-auto/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/work/fix-auto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/work/fix-auto/"/>
   </url>
   <url>
     <loc>https://bx.media/work/pagani/</loc>
     <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/work/pagani/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/work/pagani/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/work/pagani/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/work/pagani/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/work/pagani/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/work/pagani/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/work/pagani/"/>
   </url>
   <url>
     <loc>https://bx.media/work/arabgt-red-eye-edit/</loc>
     <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/work/arabgt-red-eye-edit/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/work/arabgt-red-eye-edit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/work/arabgt-red-eye-edit/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/work/arabgt-red-eye-edit/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/work/arabgt-red-eye-edit/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/work/arabgt-red-eye-edit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/work/arabgt-red-eye-edit/"/>
   </url>
 </urlset>

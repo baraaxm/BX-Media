@@ -15,3 +15,6 @@
 /services     /#services    301
 /industries   /#industries  301
 /projects     /work/        301
+
+# Arabic site: Arabic not-found page for missing /ar/ URLs
+/ar/*  /ar/404.html  404
