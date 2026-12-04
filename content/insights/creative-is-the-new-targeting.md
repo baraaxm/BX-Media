@@ -21,7 +21,7 @@ Picture two ads from the same Riyadh detailing centre, both running with broad t
 
 The platform reads both. It learns quickly that the first one holds the attention of luxury and performance car owners, and the second one gets clicks from price-sensitive SUV owners. Each ad finds its own audience. The video you make decides who you reach.
 
-This is why "we targeted the wrong people" is now usually a creative problem. If the ad speaks to everyone, the algorithm finds whoever clicks cheapest, which is rarely who buys a SAR 15,000 protection package.
+This is why "we targeted the wrong people" is now usually a creative problem. If the ad speaks to everyone, the algorithm finds whoever clicks cheapest, which is rarely who buys a premium protection package.
 
 ## The evidence that creative drives results
 

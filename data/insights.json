@@ -1,17 +1,111 @@
 {
   "hub": {
-    "title": "Automotive Marketing Insights for Saudi Arabia",
+    "title": "Automotive Production and Marketing Insights for Saudi Arabia",
     "h1": "Insights",
-    "lead": "Data, playbooks and lessons from the shoots and campaigns we run for car care centres, dealerships and automotive brands in Saudi Arabia and the GCC.",
-    "metaDescription": "Guides and data on automotive marketing in Saudi Arabia: car care and detailing marketing, paid ads creative, lead follow-up, dealership and launch campaigns."
+    "lead": "Production know-how, data and playbooks from the shoots and campaigns we run for car brands, dealerships and car care centres in Saudi Arabia and the GCC.",
+    "metaDescription": "Guides on automotive video production and marketing in Saudi Arabia: how car shoots work, video formats, launches, dealership and car care content, and the data behind them."
   },
   "categories": {
+    "production": "Production",
     "car-care": "Car Care Growth",
     "paid-ads": "Paid Ads & Creative",
     "data": "Data & Research",
     "brands": "Dealerships & Brands"
   },
   "articles": [
+    {
+      "slug": "automotive-video-production-saudi-arabia",
+      "category": "production",
+      "title": "Automotive Video Production in Saudi Arabia: How a Car Shoot Works, From Brief to Delivery",
+      "h1": "Automotive Video Production in Saudi Arabia: How a Car Shoot Works",
+      "metaDescription": "The six stages of an automotive video production in Saudi Arabia, from the brief and locations to post-production and delivery, with examples from real BX Media shoots.",
+      "dek": "From the brief to the last cutdown, this is how we plan and shoot automotive films across Saudi Arabia, with real examples from our launches, documentaries and car care work.",
+      "published": "2026-12-04",
+      "updated": "2026-12-04",
+      "image": "assets/Projects/albassami0001.jpg",
+      "takeaways": [
+        "An automotive shoot runs in six stages: brief, concept, locations and logistics, the shoot, post-production and delivery.",
+        "Plan every deliverable before the shoot (hero film, vertical reels, stills, creator cuts) so one production feeds every channel.",
+        "Saudi locations such as AlUla, Umluj, Jeddah and Taif shape the light, the logistics and the schedule.",
+        "The work continues after delivery: the content is connected to landing pages and reporting, and the results shape the next shoot."
+      ],
+      "faqs": [
+        [
+          "Where can you film cars in Saudi Arabia?",
+          "We are based in Riyadh and have filmed across the Kingdom, including AlUla, Umluj, Jeddah, Taif, Al Baha, Al-Ahsa, Qassim and Hail, as well as city venues such as Boulevard Riyadh and Dirab Park."
+        ],
+        [
+          "Do you shoot car photography as well as video?",
+          "Yes. Stills are captured alongside the film, so a campaign gets a matching image set from the same shoot."
+        ],
+        [
+          "What formats do you deliver?",
+          "Whatever the campaign needs, from 2.39:1 widescreen films and 4K launch films to 16:9 long-form episodes and 9:16 vertical reels, in Arabic and English."
+        ],
+        [
+          "How much does automotive video production cost in Saudi Arabia?",
+          "It depends on shoot days and locations, car logistics, talent and creators, the number of deliverables, post-production depth and usage. Every production is quoted from a short brief."
+        ]
+      ],
+      "sources": [],
+      "related": [
+        "automotive-video-formats-saudi-arabia",
+        "car-launch-campaign-saudi-arabia-gcc",
+        "dealership-marketing-saudi-arabia"
+      ],
+      "cta": {
+        "heading": "Planning a shoot?",
+        "text": "Tell us about the car, the moment and where the content will run. We reply within 24 hours with a plan.",
+        "interest": "production"
+      }
+    },
+    {
+      "slug": "automotive-video-formats-saudi-arabia",
+      "category": "production",
+      "title": "Reels, Films or Long-Form? Choosing Automotive Video Formats in Saudi Arabia",
+      "h1": "Reels, Films or Long-Form? Choosing Automotive Video Formats",
+      "metaDescription": "Vertical reels, widescreen hero films, long-form YouTube series, creator videos and showcase reels: when to use each for automotive brands in Saudi Arabia, with real lengths and ratios.",
+      "dek": "Every format has a job. Here is when to use vertical reels, cinema-ratio films, long-form series, creator videos and showcase reels, with real lengths and ratios from our automotive work.",
+      "published": "2026-12-04",
+      "updated": "2026-12-04",
+      "image": "assets/Projects/pagani.jpg",
+      "takeaways": [
+        "Vertical reels win discovery, widescreen films carry launches, long-form builds audience and trust, creator videos add credibility.",
+        "TikTok (44.8 million adults), YouTube (27.6 million) and Snapchat (26.6 million) lead advertising reach in Saudi Arabia.",
+        "Frame key shots for both 16:9 and 9:16 on the day. A widescreen frame cropped to vertical loses the car.",
+        "Connect every format to a measurable next step, then plan the next shoot from what each one achieved."
+      ],
+      "faqs": [
+        [
+          "Which video format works best for car launches in Saudi Arabia?",
+          "Most launches need a widescreen hero film for the reveal, several vertical reels for TikTok, Snapchat and Instagram, and creator videos for credibility, all planned from one shoot."
+        ],
+        [
+          "How long should an automotive reel be?",
+          "In our work, vertical launch and showcase reels usually run from about 26 seconds to just over a minute, while creator reels that explain features run about one to three minutes."
+        ],
+        [
+          "Is long-form video worth it for automotive brands?",
+          "For motorsport and enthusiast audiences, yes. Our nine-episode SAMF series with ArabGT, with episodes of 8 to 33 minutes, reached over 1 million organic views on YouTube."
+        ]
+      ],
+      "sources": [
+        [
+          "DataReportal: Digital 2027, Saudi Arabia (November 2026)",
+          "https://datareportal.com/reports/digital-2027-saudi-arabia"
+        ]
+      ],
+      "related": [
+        "automotive-video-production-saudi-arabia",
+        "saudi-social-media-statistics-2026",
+        "car-launch-campaign-saudi-arabia-gcc"
+      ],
+      "cta": {
+        "heading": "One shoot, every format",
+        "text": "We plan the hero film, the reels, the stills and the versions together. Tell us what you are launching.",
+        "interest": "production"
+      }
+    },
     {
       "slug": "car-detailing-marketing-riyadh",
       "category": "car-care",
@@ -51,14 +145,36 @@
         ]
       ],
       "sources": [
-        ["6Wresearch: Saudi Arabia car window tinting film, PPF and ceramic coating market (January 2026)", "https://www.6wresearch.com/press-release/saudi-arabia-car-window-tinting-film-ppf-and-ceramic-coating-market-is-projected-to-grow-at-a-cagr-of-138-during-2025-2031f"],
-        ["BestSellingCarsBlog: Saudi Arabia full year 2025 (February 2026)", "https://bestsellingcarsblog.com/2026/02/saudi-arabia-full-year-2025-hyundai-accent-snaps-to-spot-toyota-camry-real-leader-highest-volume-in-10-years"],
-        ["BestSellingCarsBlog: Saudi Arabia H1 2026 (August 2026)", "https://bestsellingcarsblog.com/2026/08/saudi-arabia-h1-2026-haval-48-jetour-22-6-islands-of-growth-in-market-off-23-5/"],
-        ["DataReportal: Digital 2027, Saudi Arabia (November 2026)", "https://datareportal.com/reports/digital-2027-saudi-arabia"],
-        ["Meta Engineering: Meta Andromeda, next-gen personalized ads retrieval (December 2024)", "https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/"],
-        ["Harvard Business Review: The Short Life of Online Sales Leads (March 2011)", "https://hbr.org/2011/03/the-short-life-of-online-sales-leads"]
+        [
+          "6Wresearch: Saudi Arabia car window tinting film, PPF and ceramic coating market (January 2026)",
+          "https://www.6wresearch.com/press-release/saudi-arabia-car-window-tinting-film-ppf-and-ceramic-coating-market-is-projected-to-grow-at-a-cagr-of-138-during-2025-2031f"
+        ],
+        [
+          "BestSellingCarsBlog: Saudi Arabia full year 2025 (February 2026)",
+          "https://bestsellingcarsblog.com/2026/02/saudi-arabia-full-year-2025-hyundai-accent-snaps-to-spot-toyota-camry-real-leader-highest-volume-in-10-years"
+        ],
+        [
+          "BestSellingCarsBlog: Saudi Arabia H1 2026 (August 2026)",
+          "https://bestsellingcarsblog.com/2026/08/saudi-arabia-h1-2026-haval-48-jetour-22-6-islands-of-growth-in-market-off-23-5/"
+        ],
+        [
+          "DataReportal: Digital 2027, Saudi Arabia (November 2026)",
+          "https://datareportal.com/reports/digital-2027-saudi-arabia"
+        ],
+        [
+          "Meta Engineering: Meta Andromeda, next-gen personalized ads retrieval (December 2024)",
+          "https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/"
+        ],
+        [
+          "Harvard Business Review: The Short Life of Online Sales Leads (March 2011)",
+          "https://hbr.org/2011/03/the-short-life-of-online-sales-leads"
+        ]
       ],
-      "related": ["qualified-leads-car-care-crm-follow-up", "creative-is-the-new-targeting", "saudi-social-media-statistics-2026"],
+      "related": [
+        "qualified-leads-car-care-crm-follow-up",
+        "creative-is-the-new-targeting",
+        "saudi-social-media-statistics-2026"
+      ],
       "cta": {
         "heading": "Grow your car care centre with a partner measured on booked jobs",
         "text": "Creative, paid ads, CRM and follow-up for detailing, PPF, ceramic and tint centres in Riyadh and across Saudi Arabia.",
@@ -104,11 +220,24 @@
         ]
       ],
       "sources": [
-        ["DataReportal: Digital 2027, Saudi Arabia (5 November 2026)", "https://datareportal.com/reports/digital-2027-saudi-arabia"],
-        ["Gulf News: Snapchat dominates among Saudi youth, with 90% of users aged 13-34", "https://gulfnews.com/world/gulf/saudi/snapchat-dominates-among-saudi-youth-with-90-of-users-aged-13-34-1.500043687"],
-        ["Google: Introducing AI Mode in Arabic (October 2025)", "https://blog.google/intl/en-mena/product-updates/explore-get-answers/introducing-ai-mode-in-arabic/"]
+        [
+          "DataReportal: Digital 2027, Saudi Arabia (5 November 2026)",
+          "https://datareportal.com/reports/digital-2027-saudi-arabia"
+        ],
+        [
+          "Gulf News: Snapchat dominates among Saudi youth, with 90% of users aged 13-34",
+          "https://gulfnews.com/world/gulf/saudi/snapchat-dominates-among-saudi-youth-with-90-of-users-aged-13-34-1.500043687"
+        ],
+        [
+          "Google: Introducing AI Mode in Arabic (October 2025)",
+          "https://blog.google/intl/en-mena/product-updates/explore-get-answers/introducing-ai-mode-in-arabic/"
+        ]
       ],
-      "related": ["car-detailing-marketing-riyadh", "creative-is-the-new-targeting", "dealership-marketing-saudi-arabia"],
+      "related": [
+        "car-detailing-marketing-riyadh",
+        "creative-is-the-new-targeting",
+        "dealership-marketing-saudi-arabia"
+      ],
       "cta": {
         "heading": "Plan your platform mix with real numbers",
         "text": "We'll recommend where your budget should go, based on your business and your customers, not on audience size alone.",
@@ -150,13 +279,32 @@
         ]
       ],
       "sources": [
-        ["Meta Engineering: Meta Andromeda, next-gen personalized ads retrieval (December 2024)", "https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/"],
-        ["TikTok for Business: How to build campaigns your way with Smart+", "https://ads.tiktok.com/business/blog/smart-plus-ai-performance-solution"],
-        ["Google Ads Help: Creative Excellence Guide for Demand Gen campaigns", "https://support.google.com/google-ads/answer/14733311"],
-        ["Nielsen: When it comes to advertising effectiveness, what is key? (October 2017)", "https://www.nielsen.com/insights/2017/when-it-comes-to-advertising-effectiveness-what-is-key/"],
-        ["MarketingCharts: Creative quality has biggest impact on ad effectiveness", "https://www.marketingcharts.com/television-80662"]
+        [
+          "Meta Engineering: Meta Andromeda, next-gen personalized ads retrieval (December 2024)",
+          "https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/"
+        ],
+        [
+          "TikTok for Business: How to build campaigns your way with Smart+",
+          "https://ads.tiktok.com/business/blog/smart-plus-ai-performance-solution"
+        ],
+        [
+          "Google Ads Help: Creative Excellence Guide for Demand Gen campaigns",
+          "https://support.google.com/google-ads/answer/14733311"
+        ],
+        [
+          "Nielsen: When it comes to advertising effectiveness, what is key? (October 2017)",
+          "https://www.nielsen.com/insights/2017/when-it-comes-to-advertising-effectiveness-what-is-key/"
+        ],
+        [
+          "MarketingCharts: Creative quality has biggest impact on ad effectiveness",
+          "https://www.marketingcharts.com/television-80662"
+        ]
       ],
-      "related": ["qualified-leads-car-care-crm-follow-up", "car-detailing-marketing-riyadh", "saudi-social-media-statistics-2026"],
+      "related": [
+        "qualified-leads-car-care-crm-follow-up",
+        "car-detailing-marketing-riyadh",
+        "saudi-social-media-statistics-2026"
+      ],
       "cta": {
         "heading": "Creative and performance, under one roof",
         "text": "Our automotive crew shoots the ads, and our performance team runs and tests them. Tell us what you're selling.",
@@ -202,10 +350,20 @@
         ]
       ],
       "sources": [
-        ["Harvard Business Review: The Short Life of Online Sales Leads (March 2011)", "https://hbr.org/2011/03/the-short-life-of-online-sales-leads"],
-        ["DataReportal: Digital 2027, Saudi Arabia (November 2026)", "https://datareportal.com/reports/digital-2027-saudi-arabia"]
+        [
+          "Harvard Business Review: The Short Life of Online Sales Leads (March 2011)",
+          "https://hbr.org/2011/03/the-short-life-of-online-sales-leads"
+        ],
+        [
+          "DataReportal: Digital 2027, Saudi Arabia (November 2026)",
+          "https://datareportal.com/reports/digital-2027-saudi-arabia"
+        ]
       ],
-      "related": ["car-detailing-marketing-riyadh", "creative-is-the-new-targeting", "dealership-marketing-saudi-arabia"],
+      "related": [
+        "car-detailing-marketing-riyadh",
+        "creative-is-the-new-targeting",
+        "dealership-marketing-saudi-arabia"
+      ],
       "cta": {
         "heading": "Turn enquiries into booked jobs",
         "text": "We set up the qualification, CRM, dashboards and follow-up content, and stay on the result with your team.",
@@ -247,11 +405,24 @@
         ]
       ],
       "sources": [
-        ["BestSellingCarsBlog: Saudi Arabia full year 2025 (February 2026)", "https://bestsellingcarsblog.com/2026/02/saudi-arabia-full-year-2025-hyundai-accent-snaps-to-spot-toyota-camry-real-leader-highest-volume-in-10-years"],
-        ["BestSellingCarsBlog: Saudi Arabia H1 2026 (August 2026)", "https://bestsellingcarsblog.com/2026/08/saudi-arabia-h1-2026-haval-48-jetour-22-6-islands-of-growth-in-market-off-23-5/"],
-        ["DataReportal: Digital 2027, Saudi Arabia (November 2026)", "https://datareportal.com/reports/digital-2027-saudi-arabia"]
+        [
+          "BestSellingCarsBlog: Saudi Arabia full year 2025 (February 2026)",
+          "https://bestsellingcarsblog.com/2026/02/saudi-arabia-full-year-2025-hyundai-accent-snaps-to-spot-toyota-camry-real-leader-highest-volume-in-10-years"
+        ],
+        [
+          "BestSellingCarsBlog: Saudi Arabia H1 2026 (August 2026)",
+          "https://bestsellingcarsblog.com/2026/08/saudi-arabia-h1-2026-haval-48-jetour-22-6-islands-of-growth-in-market-off-23-5/"
+        ],
+        [
+          "DataReportal: Digital 2027, Saudi Arabia (November 2026)",
+          "https://datareportal.com/reports/digital-2027-saudi-arabia"
+        ]
       ],
-      "related": ["car-launch-campaign-saudi-arabia-gcc", "creative-is-the-new-targeting", "saudi-social-media-statistics-2026"],
+      "related": [
+        "car-launch-campaign-saudi-arabia-gcc",
+        "creative-is-the-new-targeting",
+        "saudi-social-media-statistics-2026"
+      ],
       "cta": {
         "heading": "More test drives from the demand you already create",
         "text": "Model content, creators, paid media and lead handling for dealer groups and distributors in Saudi Arabia.",
@@ -293,10 +464,20 @@
         ]
       ],
       "sources": [
-        ["BestSellingCarsBlog: Saudi Arabia H1 2026 (August 2026)", "https://bestsellingcarsblog.com/2026/08/saudi-arabia-h1-2026-haval-48-jetour-22-6-islands-of-growth-in-market-off-23-5/"],
-        ["DataReportal: Digital 2027, Saudi Arabia (November 2026)", "https://datareportal.com/reports/digital-2027-saudi-arabia"]
+        [
+          "BestSellingCarsBlog: Saudi Arabia H1 2026 (August 2026)",
+          "https://bestsellingcarsblog.com/2026/08/saudi-arabia-h1-2026-haval-48-jetour-22-6-islands-of-growth-in-market-off-23-5/"
+        ],
+        [
+          "DataReportal: Digital 2027, Saudi Arabia (November 2026)",
+          "https://datareportal.com/reports/digital-2027-saudi-arabia"
+        ]
       ],
-      "related": ["dealership-marketing-saudi-arabia", "creative-is-the-new-targeting", "saudi-social-media-statistics-2026"],
+      "related": [
+        "dealership-marketing-saudi-arabia",
+        "creative-is-the-new-targeting",
+        "saudi-social-media-statistics-2026"
+      ],
       "cta": {
         "heading": "Planning a launch in Saudi Arabia or the GCC?",
         "text": "We plan the shoot, the creators, the paid media and the lead handling as one campaign.",

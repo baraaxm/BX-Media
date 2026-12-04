@@ -73,6 +73,7 @@ Format rules:
 3. Items of type "text" are plain text. Return plain text only.
 4. Keep unchanged: brand, model, client and company names in Latin script, @handles, phone numbers, emails, URLs, and any Arabic already in the text.
 5. Use Western digits (0-9) and keep every figure exactly.
+7. Never use the em dash. Use a comma, a full stop or a colon instead.
 6. If an item is only a name or a code that should stay as it is, return it unchanged.
 
 Glossary and voice notes:

@@ -35,7 +35,7 @@ Five years ago, paid social was about finding the right audience: interests, loo
 
 For a detailing centre, that changes where the effort goes. A reel of a satin PPF wrap on a G-Class finds a different buyer than a family-SUV ceramic offer, even with the same broad targeting. The video *is* the targeting. We explain this in depth in [Creative Is the New Targeting](/insights/creative-is-the-new-targeting/), but here is what it means in practice:
 
-- **Make more distinct concepts, not more edits of one video.** We plan 8 to 12 genuinely different ideas a month: protection, pride, proof, price and offer angles, in different formats.
+- **Make more distinct concepts, not more edits of one video.** Plan a fresh batch of genuinely different ideas every month: protection, pride, proof, price and offer angles, in different formats.
 - **Lead with the car and the finish.** Macro shots of paint texture, water beading on a fresh coating, the moment the film is squeegeed down. That is what stops the scroll.
 - **Speak like your customers.** Arabic voice-over and on-screen text in the words people use: نانو سيراميك, حماية الطلاء, عازل حراري. Not a literal translation of an English script.
 - **Show the place and the people.** Customers are trusting you with a car worth hundreds of thousands of riyals. Your bay, your installers and your process build that trust faster than any slogan.
@@ -94,20 +94,15 @@ A lead that did not book in week one is often still a buyer in week three. When 
 Want this system for your centre? | We set up the creative, the ads, the CRM and the follow-up library for car care centres in Riyadh and across Saudi Arabia. | /car-care-marketing/ | See how it works
 :::
 
-## What should a detailing centre budget? A worked example
+## What should a detailing centre budget?
 
-Work backwards from booked jobs, not forwards from a budget. The maths is simple:
+Work backwards from booked jobs, not forwards from a budget:
 
 **Media budget = booked jobs you want ÷ booking rate × cost per qualified lead**
 
-Here is an example with made-up numbers, only to show the maths. Your real figures come from the first four to six weeks of data.
+Start with the number of extra jobs your bays can handle each month and your average ticket. The first four to six weeks of a campaign then give you your real booking rate and cost per qualified lead, and the budget follows the cost per booked job from there.
 
-- You want **15 extra full-front PPF and ceramic jobs** a month, at an average ticket of **SAR 7,500**.
-- If **1 in 8** qualified leads books, you need **120 qualified leads**.
-- If a qualified lead costs **SAR 120**, the media budget is **SAR 14,400**.
-- That is **SAR 960 per booked job** against SAR 112,500 in revenue.
-
-Two levers move that equation more than anything else. Better creative lowers the cost per qualified lead. Better follow-up raises the booking rate. Production and nurturing content are not overhead. They are the two biggest levers you have.
+Two levers move that equation more than anything else. Better creative lowers the cost per qualified lead. Better follow-up raises the booking rate. Production and follow-up content are not overhead. They are the two biggest levers you have.
 
 ## The six numbers to watch every week
 

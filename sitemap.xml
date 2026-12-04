@@ -71,6 +71,34 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/insights/"/>
   </url>
   <url>
+    <loc>https://bx.media/insights/automotive-video-production-saudi-arabia/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/insights/automotive-video-production-saudi-arabia/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/insights/automotive-video-production-saudi-arabia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/insights/automotive-video-production-saudi-arabia/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/insights/automotive-video-production-saudi-arabia/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/insights/automotive-video-production-saudi-arabia/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/insights/automotive-video-production-saudi-arabia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/insights/automotive-video-production-saudi-arabia/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/insights/automotive-video-formats-saudi-arabia/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/insights/automotive-video-formats-saudi-arabia/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/insights/automotive-video-formats-saudi-arabia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/insights/automotive-video-formats-saudi-arabia/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/insights/automotive-video-formats-saudi-arabia/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/insights/automotive-video-formats-saudi-arabia/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/insights/automotive-video-formats-saudi-arabia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/insights/automotive-video-formats-saudi-arabia/"/>
+  </url>
+  <url>
     <loc>https://bx.media/insights/car-detailing-marketing-riyadh/</loc>
     <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/insights/car-detailing-marketing-riyadh/"/>
@@ -167,6 +195,20 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/services/automotive-video-production/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/services/automotive-video-production/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/services/automotive-video-production/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/services/automotive-post-production/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/services/automotive-post-production/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/services/automotive-post-production/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/services/automotive-post-production/"/>
+  </url>
+  <url>
+    <loc>https://bx.media/ar/services/automotive-post-production/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bx.media/services/automotive-post-production/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bx.media/ar/services/automotive-post-production/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bx.media/services/automotive-post-production/"/>
   </url>
   <url>
     <loc>https://bx.media/services/automotive-social-media-management/</loc>

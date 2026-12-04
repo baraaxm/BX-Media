@@ -2,7 +2,7 @@
 
 Most car care centres that have tried paid ads tell us the same story. The agency delivered hundreds of leads at a great cost per lead. The sales team called them. Almost nobody booked. Within three months, everyone agreed that "ads don't work for our business".
 
-The ads did work. They did exactly what they were told to do: find people who fill in forms cheaply. Nobody told them to find people who buy a SAR 10,000 protection package, and nobody built the system to turn interest into a booking.
+The ads did work. They did exactly what they were told to do: find people who fill in forms cheaply. Nobody told them to find people who buy a premium protection package, and nobody built the system to turn interest into a booking.
 
 That is the difference we focus on. We are not paid to deliver leads. We are measured on **qualified leads and the jobs they turn into**. That means setting up the CRM, the dashboards, the follow-up and the content that gets a premium buyer from "how much?" to a confirmed date, even when that takes weeks.
 

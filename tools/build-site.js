@@ -182,7 +182,6 @@ const NAV_ITEMS = [
   ["About", "/#about"],
   ["Services", "/#services"],
   ["Work", "/work/"],
-  ["Results", "/results/"],
   ["Insights", "/insights/"],
   ["Contact", "/#contact"],
 ];
@@ -215,7 +214,7 @@ function footerInner() {
       <div class="footer-content">
         <div class="footer-section">
           <h3>BX Media</h3>
-          <p>We don't just create content — we engineer experiences. At BX Media, every shot, story, and strategy is designed to amplify your brand, fuel engagement, and accelerate results.</p>
+          <p>${esc(site.entity.short)}</p>
           <address class="footer-nap">
             ${ENTITY}<br />
             ${esc(C.city)}, ${esc(C.country)}<br />
@@ -238,12 +237,11 @@ ${ind}
         <div class="footer-section">
           <h4>Quick Links</h4>
           <ul>
-            <li><a href="/">Home</a></li>
-            <li><a href="/#about">About</a></li>
             <li><a href="/work/">Work</a></li>
-            <li><a href="/${site.carCare.path}/">Car Care Marketing</a></li>
+            <li><a href="/#about">About</a></li>
             <li><a href="/results/">Results</a></li>
             <li><a href="/insights/">Insights</a></li>
+            <li><a href="/${site.carCare.path}/">Car Care Centres</a></li>
             <li><a href="/#contact">Contact</a></li>
           </ul>
         </div>
@@ -304,7 +302,7 @@ function ctaBand({ heading, text, interest, waText }) {
         <h2>${esc(heading)}</h2>
         <p>${esc(text)}</p>
         <div class="cta-actions">
-          <a class="cta-btn" href="/?interest=${encodeURIComponent(interest)}#contact"><span>Send a brief</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+          <a class="cta-btn" href="/?interest=${encodeURIComponent(interest)}#contact"><span>Start a project</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
           <a class="cta-btn cta-btn--ghost" href="${esc(waLink(waText))}" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>WhatsApp us</span></a>
         </div>
         <p class="cta-note">We reply within 24 hours with a tailored content roadmap.</p>
@@ -403,8 +401,8 @@ function orgNode() {
     "@id": ORG_ID,
     name: ENTITY,
     alternateName: ["BX Media", "BXM Auto"],
-    description:
-      "BX Media Automotive is a Riyadh-based automotive content and video production agency. It produces cinematic videos, social media content and influencer campaigns for car brands, dealerships, detailing and service centres, and motorsport organisers across Saudi Arabia and the GCC.",
+    description: site.entity.description,
+    slogan: site.entity.slogan,
     url: `${DOMAIN}/`,
     logo: { "@type": "ImageObject", url: LOGO },
     image: `${DOMAIN}/bxmedia-preview.jpg`,
@@ -420,12 +418,18 @@ function orgNode() {
     knowsAbout: [
       "automotive video production",
       "car commercial production",
+      "automotive brand films",
+      "car photography",
+      "automotive documentary production",
       "vehicle launch campaigns",
-      "automotive social media management",
-      "automotive influencer marketing",
+      "automotive post-production and color grading",
+      "automotive social media content",
+      "automotive creator and influencer collaborations",
       "motorsport event coverage",
       "car detailing content",
+      "automotive landing pages, lead flows and paid ads",
     ],
+    knowsLanguage: ["en", "ar"],
     contactPoint: [
       {
         "@type": "ContactPoint",
@@ -444,7 +448,7 @@ function orgNode() {
         itemOffered: { "@id": `${DOMAIN}/services/${s.slug}/#service` },
       })),
     },
-    sameAs: [C.instagram, C.linkedin],
+    sameAs: [C.instagram, C.linkedin, C.vimeo],
   };
 }
 
@@ -923,7 +927,7 @@ function buildServicePage(s) {
         <h1>${esc(s.h1)}</h1>
         <p class="lead">${esc(s.intro)}</p>
         <div class="cta-actions">
-          <a class="cta-btn" href="/?interest=${s.interest}#contact"><span>Send a brief</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+          <a class="cta-btn" href="/?interest=${s.interest}#contact"><span>Start a project</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
           <a class="cta-btn cta-btn--ghost" href="${esc(waLink(waText))}" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>WhatsApp us</span></a>
         </div>
       </header>
@@ -1008,7 +1012,7 @@ function buildIndustryPage(ind) {
         <h1>${esc(ind.h1)}</h1>
         <p class="lead">${esc(ind.intro)}</p>
         <div class="cta-actions">
-          <a class="cta-btn" href="/?interest=${ind.interest}#contact"><span>Send a brief</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+          <a class="cta-btn" href="/?interest=${ind.interest}#contact"><span>Start a project</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
           <a class="cta-btn cta-btn--ghost" href="${esc(waLink(waText))}" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>WhatsApp us</span></a>
         </div>
       </header>
@@ -1128,7 +1132,9 @@ function buildArticle(a) {
       publisher: { "@id": ORG_ID },
       mainEntityOfPage: url,
       isPartOf: { "@id": `${DOMAIN}/insights/#page` },
-      citation: a.sources.map(([name, href]) => ({ "@type": "CreativeWork", name: noDash(name), url: href })),
+      ...(a.sources.length
+        ? { citation: a.sources.map(([name, href]) => ({ "@type": "CreativeWork", name: noDash(name), url: href })) }
+        : {}),
     },
     breadcrumb([["Home", `${DOMAIN}/`], ["Insights", `${DOMAIN}/insights/`], [a.h1, url]]),
   ];
@@ -1164,12 +1170,12 @@ ${a.takeaways.map((t) => `                <li>${esc(t)}</li>`).join("\n")}
 ${a.html}
             </div>
 ${a.faqs && a.faqs.length ? faqHtml(a.faqs) : ""}
-            <section class="article-sources" aria-labelledby="sources-heading">
+${a.sources.length ? `            <section class="article-sources" aria-labelledby="sources-heading">
               <h2 id="sources-heading">Sources</h2>
               <ol>
 ${a.sources.map(([name, href]) => `                <li><a href="${esc(href)}" target="_blank" rel="noopener">${esc(name)}</a></li>`).join("\n")}
               </ol>
-            </section>
+            </section>` : ""}
           </div>
         </div>
       </article>
@@ -1237,7 +1243,7 @@ function buildCarCare() {
         <h1>${esc(P.h1)}</h1>
         <p class="lead">${esc(P.lead)}</p>
         <div class="cta-actions">
-          <a class="cta-btn" href="/?interest=${P.interest}#contact"><span>Get a growth plan</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+          <a class="cta-btn" href="/?interest=${P.interest}#contact"><span>Start a project</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
           <a class="cta-btn cta-btn--ghost" href="${esc(waLink(waText))}" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>WhatsApp us</span></a>
         </div>
       </header>
@@ -1429,7 +1435,7 @@ function homeGraph() {
       name: ENTITY,
       alternateName: "BX Media",
       url: `${DOMAIN}/`,
-      inLanguage: "en",
+      inLanguage: ["en", "ar"],
       publisher: { "@id": ORG_ID },
     },
     {
@@ -1481,45 +1487,47 @@ ${faqHtml(site.faqs, "Frequently asked questions").replace('<h2 id="faq-heading"
   </section>`;
 }
 
-function growthSection() {
-  const cards = [
-    ["Creative first", "On AI-run ad platforms the ad picks its own audience. We believe creative is 80 to 90% of the work, so we shoot new concepts every month."],
-    ["Ads that find buyers", "Snapchat, TikTok, Meta and Google campaigns judged on cost per booked job, not cost per click."],
-    ["CRM and follow-up", "Qualified leads in one pipeline, a live dashboard, and follow-up videos your sales team sends until the customer is ready."],
-    ["A partner on the result", "One shared dashboard and a monthly review of what sold, what didn't, and what we make next."],
-  ];
-  return `  <section id="growth" class="growth fade-in">
-    <div class="container">
-      <div class="section-header with-subtitle">
-        <h4>How We Work</h4>
-        <h2>Measured on Results, Not Reach</h2>
-        <p class="section-intro">Great content is where we start, not where we stop. We connect the creative to paid ads, lead qualification, CRM and follow-up, so it turns into booked jobs, test drives and sales.</p>
+function aboutSection() {
+  return `  <section id="about" class="about fade-in">
+    <div class="container about-flex">
+      <div class="about-logo" data-parallax="slow">
+        <img src="assets/index/7 logo.png" alt="BX Media Automotive logo" />
       </div>
-      <div class="growth-grid">
-${cards.map(([h, t], i) => `        <div class="growth-card" style="--index: ${i}"><span class="growth-num">0${i + 1}</span><h3>${esc(h)}</h3><p>${esc(t)}</p></div>`).join("\n")}
-      </div>
-      <div class="cta-actions growth-actions">
-        <a class="cta-btn" href="/results/"><span>How we partner with clients</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
-        <a class="cta-btn cta-btn--ghost" href="/${site.carCare.path}/"><span>For car care &amp; detailing centres</span></a>
+      <div class="about-text">
+        <h2 class="split-text">About BX Media Automotive</h2>
+${site.about.map((t) => `        <p>${esc(t)}</p>`).join("\n")}
       </div>
     </div>
   </section>`;
 }
 
-function homeInsightsSection() {
-  const latest = [...articles].sort((a, b) => b.updated.localeCompare(a.updated)).slice(0, 3);
-  return `  <section id="insights" class="home-insights fade-in">
+// "Services" on the homepage: four steps, each with plain-language tags that
+// link to the matching service page.
+function howWeWorkSection() {
+  const H = site.howWeWork;
+  const tag = ([label, href]) =>
+    href ? `<li><a href="${href}">${esc(label)}</a></li>` : `<li><span>${esc(label)}</span></li>`;
+  return `  <section id="services" class="services how-we-work fade-in">
     <div class="container">
       <div class="section-header">
-        <h4>Insights</h4>
-        <h2>Data and Playbooks for Automotive Marketing</h2>
+        <h4>${esc(H.eyebrow)}</h4>
+        <h2>${esc(H.heading)}</h2>
       </div>
-      <div class="insight-grid">
-${latest.map((a, i) => insightCard(a, i)).join("\n")}
-      </div>
-      <div class="view-all-work">
-        <a href="/insights/" class="cta-btn"><span>All insights</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
-      </div>
+      <ol class="how-grid">
+${H.steps
+  .map(
+    (st, i) => `        <li class="how-step" style="--index: ${i}">
+          <span class="how-num" aria-hidden="true">0${i + 1}</span>
+          <h3>${st.href ? `<a href="${st.href}">${esc(st.name)}</a>` : esc(st.name)}</h3>
+          <p>${esc(st.outcome)}</p>
+          <ul class="how-tags">
+            ${st.tags.map(tag).join("\n            ")}
+          </ul>
+        </li>`
+  )
+  .join("\n")}
+      </ol>
+      <p class="how-note">${esc(H.note)}</p>
     </div>
   </section>`;
 }
@@ -1535,9 +1543,9 @@ function buildHome() {
   html = injectBlock(html, "GA", gaSnippet());
   html = injectBlock(html, "JSONLD", "  " + jsonLd(homeGraph()));
   html = injectBlock(html, "PROJECTS", projects.filter((p) => p.featured).map((p, i) => projectCard(p, i, "")).join("\n"));
+  html = injectBlock(html, "ABOUT", aboutSection());
+  html = injectBlock(html, "SERVICES", howWeWorkSection());
   html = injectBlock(html, "INDUSTRIES", industriesSection());
-  html = injectBlock(html, "GROWTH", growthSection());
-  html = injectBlock(html, "INSIGHTS", homeInsightsSection());
   html = injectBlock(html, "FAQ", homeFaqSection());
   html = injectBlock(html, "FOOTER", footerInner());
   html = injectBlock(html, "SHOWREEL-BUTTON", "          " + showreelButton());
@@ -1579,34 +1587,39 @@ function buildSitemap(arPaths) {
 }
 
 function buildLlms() {
+  const H = site.howWeWork;
   return `# ${ENTITY}
 
-> ${ENTITY} (also known as BX Media) is an automotive content and video production agency based in Riyadh, Saudi Arabia. It produces cinematic videos, social media content and influencer campaigns for car brands, dealerships, detailing and service centres, and motorsport organisers across Saudi Arabia and the GCC.
+> ${noDash(site.entity.description)}
+
+Tagline: ${site.entity.slogan}
 
 Key facts:
-- Headquarters: ${C.city}, ${C.country}. Serves: ${site.areaServed.join(", ")}.
-- Specialisation: the automotive industry.
+- Also known as: BX Media. Headquarters: ${C.city}, ${C.country}. Serves: ${site.areaServed.join(", ")}.
+- Core service: automotive video production (commercials, brand films, launches and events, car photography, documentaries, social content, creator collaborations), plus post-production.
 - Notable result: nine long-form YouTube episodes produced with ArabGT covering SAMF motorsport championships, with over 1M organic views.
-- New enquiries: a reply within 24 hours with a tailored content roadmap.
+- Works as a long-term partner: content is connected to landing pages, lead and booking flows, paid ads and reporting.
+- New enquiries: a reply within 24 hours with a tailored plan.
+
+## How we work
+${H.steps.map((st, i) => `${i + 1}. ${st.name}: ${st.outcome} (${st.tags.map((t) => t[0]).join(", ")})`).join("\n")}
 
 ## Services
 ${site.services.map((s) => `- [${s.h1}](${DOMAIN}/services/${s.slug}/): ${noDash(s.answer)}`).join("\n")}
 
+## Case studies
+- [Portfolio overview](${DOMAIN}/work/)
+${projects.map((p) => `- [${p.detailTitle}](${DOMAIN}/work/${p.slug}/): ${noDash(p.summary)}`).join("\n")}
+
 ## Industries
 ${site.industries.map((s) => `- [${s.name}](${DOMAIN}/industries/${s.slug}/): ${noDash(s.answer)}`).join("\n")}
-
-## Car care and detailing centres
 - [${site.carCare.h1}](${DOMAIN}/${site.carCare.path}/): ${noDash(site.carCare.answer)}
-
-## How we measure results
-- [${site.results.title}](${DOMAIN}/${site.results.path}/): ${noDash(site.results.answer)}
 
 ## Insights
 ${articles.map((a) => `- [${noDash(a.h1)}](${DOMAIN}/insights/${a.slug}/): ${noDash(a.metaDescription)}`).join("\n")}
 
-## Case studies
-- [Portfolio overview](${DOMAIN}/work/)
-${projects.map((p) => `- [${p.detailTitle}](${DOMAIN}/work/${p.slug}/): ${noDash(p.summary)}`).join("\n")}
+## How we measure results
+- [${site.results.title}](${DOMAIN}/${site.results.path}/): ${noDash(site.results.answer)}
 
 ## Clients
 ${site.clients.join(", ")}.
@@ -1618,9 +1631,10 @@ ${site.faqs.map(([q, a]) => `- ${q} ${noDash(a)}`).join("\n")}
 - Email: ${C.email}
 - Phone: ${C.phone}
 - WhatsApp: https://wa.me/${C.whatsapp}
-- Brief form: ${DOMAIN}/#contact
+- Start a project: ${DOMAIN}/#contact
 - Instagram: ${C.instagram}
 - LinkedIn: ${C.linkedin}
+- Vimeo: ${C.vimeo}
 `;
 }
 
@@ -1644,6 +1658,18 @@ buildHome();
 const ar = i18n.buildArabic({ root: ROOT, pages: htmlPages, domain: DOMAIN });
 write("sitemap.xml", buildSitemap(ar.paths));
 write("llms.txt", buildLlms());
+
+// House rules, checked on every build: no em dashes, and AI never in a headline.
+const ruleBreaks = [];
+for (const f of [...htmlPages, ...[...ar.paths].map((p) => "ar" + (p.endsWith("/") ? p + "index.html" : p)), "llms.txt"]) {
+  if (!fs.existsSync(path.join(ROOT, f))) continue;
+  const html = read(f);
+  if (html.includes("\u2014")) ruleBreaks.push(`${f}: contains an em dash`);
+  for (const m of html.matchAll(/<(title|h1|h2|h3)\b[^>]*>([\s\S]*?)<\/\1>/g)) {
+    if (/\bAI\b|الذكاء الاصطناعي/.test(m[2].replace(/<[^>]+>/g, ""))) ruleBreaks.push(`${f}: AI in <${m[1]}>`);
+  }
+}
+if (ruleBreaks.length) console.warn("House-rule warnings:\n  " + ruleBreaks.join("\n  "));
 
 console.log(
   `Generated ${projects.length} work pages, work hub, ${site.services.length} service pages, ` +

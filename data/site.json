@@ -8,7 +8,8 @@
     "city": "Riyadh",
     "country": "Saudi Arabia",
     "instagram": "https://www.instagram.com/bxm.auto",
-    "linkedin": "https://www.linkedin.com/company/bxm-auto"
+    "linkedin": "https://www.linkedin.com/company/bxm-auto",
+    "vimeo": "https://vimeo.com/baraax"
   },
   "areaServed": [
     "Saudi Arabia",
@@ -54,37 +55,37 @@
   "services": [
     {
       "slug": "automotive-video-production",
-      "name": "High-End Video & Content Production",
+      "name": "Automotive Video & Photo Production",
       "h1": "Automotive Video Production in Riyadh",
       "title": "Automotive Video Production Company in Riyadh, Saudi Arabia",
-      "metaDescription": "Cinematic car videos, launch reels, brand films and YouTube series for automotive brands in Riyadh and across the GCC. See our work and send a brief.",
-      "cardText": "Cinematic reels, brand films, influencer videos, and campaign visuals tailored for the automotive industry.",
-      "answer": "BX Media Automotive is a Riyadh-based production company that specialises in video for the automotive industry: vehicle launch reels, brand films, long-form YouTube episodes, event coverage and social cutdowns for car brands, dealerships, detailing studios and motorsport organisers across Saudi Arabia and the GCC.",
+      "metaDescription": "Commercials, brand films, launch and event coverage, car photography, documentaries and social content for automotive brands in Riyadh and across the GCC. See our work.",
+      "cardText": "Commercials, brand films, launches, car photography, documentaries and social content, shot by an automotive crew.",
+      "answer": "BX Media Automotive is an automotive video production company in Riyadh. We produce commercials, brand films, vehicle launch and event coverage, car photography, documentaries and long-form YouTube series, and social content for car brands, dealerships, car care centres and motorsport organisers across Saudi Arabia and the GCC.",
       "interest": "launch",
       "includes": [
         [
-          "Vehicle launch films and reels",
-          "Hero films and vertical reels for new model reveals, built to run across Instagram, TikTok, Snapchat and YouTube."
+          "Commercials and brand films",
+          "Story-led films and commercials for car brands, distributors, dealer groups and automotive service brands."
         ],
         [
-          "Brand and campaign films",
-          "Story-led films for distributors, dealer groups and automotive service brands."
+          "Vehicle launches and events",
+          "Hero films, vertical reels and recaps for model reveals, launch events and drive experiences."
         ],
         [
-          "Long-form YouTube production",
-          "Multi-episode series and event coverage, such as our nine-episode SAMF motorsport series with ArabGT."
+          "Car photography",
+          "Stills of the car, the details and the experience, shot alongside the film so every campaign has a matching image set."
         ],
         [
-          "Product and service showcases",
-          "Detailing, paint protection and service-centre reels that show the work up close."
+          "Documentary and long-form",
+          "Multi-episode series and documentaries, such as our nine-episode SAMF motorsport series with ArabGT."
         ],
         [
-          "Event and motorsport coverage",
-          "On-location crews for championships, rallies, track days and launch events."
+          "Social content",
+          "Reels, stories and cutdowns made for Instagram, TikTok, Snapchat and YouTube, so one production feeds every channel."
         ],
         [
-          "Social cutdowns",
-          "Shoots are repurposed into platform-specific edits so one production feeds more of your channels."
+          "Creator collaborations",
+          "Shoots with automotive creators such as @SaudiStig, produced to the same standard as brand content."
         ]
       ],
       "process": [
@@ -102,13 +103,13 @@
         ],
         [
           "Post-production",
-          "Edit, colour, sound design and platform-ready cutdowns."
+          "Edit, color, sound design, VFX and platform-ready cutdowns."
         ]
       ],
       "faqs": [
         [
           "What kinds of videos do you make?",
-          "Launch reels, brand films, long-form YouTube episodes, creator videos, event and motorsport coverage, and detailing or service showcases, all for automotive brands."
+          "Commercials, brand films, launch and event coverage, documentaries and long-form YouTube series, creator videos, car care showcases and social content, plus car photography, all for automotive brands."
         ],
         [
           "Where can you film?",
@@ -119,7 +120,81 @@
           "It depends on deliverables, shoot days, locations and talent. Send a short brief or a WhatsApp message and we'll come back within 24 hours with a tailored plan."
         ]
       ],
-      "intro": "Launch films, brand stories, YouTube series and reels, shot and cut by a crew that only lives and breathes cars. From reveal day to the last social cutdown, we make your vehicles the hero of every frame."
+      "intro": "Commercials, brand films, launches, car photography and documentaries, shot and cut by a crew that only works on cars. From reveal day to the last social cutdown, the car is the hero of every frame.",
+      "insights": [
+        "automotive-video-production-saudi-arabia",
+        "automotive-video-formats-saudi-arabia",
+        "car-launch-campaign-saudi-arabia-gcc"
+      ]
+    },
+    {
+      "slug": "automotive-post-production",
+      "name": "Post-Production & Finishing",
+      "h1": "Automotive Post-Production in Riyadh",
+      "title": "Automotive Post-Production in Riyadh: Editing, Color Grading & VFX",
+      "metaDescription": "Editing, color grading, sound design, VFX and CGI, and versions for every format, for automotive films and campaigns in Riyadh, Saudi Arabia and the GCC.",
+      "cardText": "Editing, color grading, sound design, VFX and versioning, finished for every screen the content will live on.",
+      "answer": "BX Media Automotive provides post-production for automotive content in Riyadh: editing, color grading, sound design, VFX and CGI, and versioning into every format a campaign needs, from widescreen cinema films to vertical reels. It can be booked on its own for existing footage, or as part of a BX Media production.",
+      "interest": "post",
+      "includes": [
+        [
+          "Editing",
+          "Story-first edits for commercials, brand films, documentaries and long-form series."
+        ],
+        [
+          "Color grading",
+          "A consistent cinematic look that keeps paint colours and finishes true to the car."
+        ],
+        [
+          "Sound design and mix",
+          "Engine notes, effects and music mixed so the car sounds as good as it looks."
+        ],
+        [
+          "VFX and CGI",
+          "Clean-ups, screen replacements, environments and generated shots where they serve the idea."
+        ],
+        [
+          "Versioning and cutdowns",
+          "Every film versioned into the lengths, ratios and languages each platform needs, with AI-assisted tools that speed up the repetitive work."
+        ],
+        [
+          "Delivery for every screen",
+          "Masters and platform-ready files, from 2.39:1 widescreen and 4K to 9:16 reels."
+        ]
+      ],
+      "process": [
+        [
+          "Review",
+          "We review the footage, the brief and where the content will run."
+        ],
+        [
+          "Edit",
+          "Story, pace and structure, refined with your feedback."
+        ],
+        [
+          "Finish",
+          "Colour, sound, VFX and graphics."
+        ],
+        [
+          "Version and deliver",
+          "Cutdowns, ratios and languages, delivered ready to publish."
+        ]
+      ],
+      "faqs": [
+        [
+          "Can we book post-production without a shoot?",
+          "Yes. Post-production can be booked on its own for footage you already have, or as part of a production with our crew."
+        ],
+        [
+          "Which formats do you deliver?",
+          "Whatever the campaign needs: widescreen films up to 2.39:1 and 4K, 16:9 for YouTube, and vertical 9:16 versions for Instagram, TikTok and Snapchat, in Arabic and English."
+        ]
+      ],
+      "intro": "The edit is where the shoot becomes a story. We cut, grade, mix and version automotive content so it looks right on every screen it will live on, from a cinema-ratio hero film to a vertical reel.",
+      "insights": [
+        "automotive-video-formats-saudi-arabia",
+        "automotive-video-production-saudi-arabia"
+      ]
     },
     {
       "slug": "automotive-social-media-management",
@@ -184,7 +259,7 @@
       "h1": "Automotive Influencer Marketing in Saudi Arabia",
       "title": "Automotive Influencer Marketing Agency in Saudi Arabia",
       "metaDescription": "Connect your car brand with the right Saudi and GCC automotive creators. We plan, produce and deliver influencer campaigns end to end.",
-      "cardText": "Connect your brand with the right creators to reach, engage, and convert your target audience.",
+      "cardText": "Creator collaborations with the right automotive influencers, produced by our own crew.",
       "answer": "BX Media Automotive runs automotive influencer campaigns in Saudi Arabia: we match brands with relevant car creators, plan the concept, produce the content with our own crew and deliver it ready to publish. Work includes a Toyota LC300 HEV MAX off-road reel and a series of brand reels with creator @SaudiStig for Soueast, EVIQ, realme, Motul, TMD Friction and others.",
       "interest": "influencer",
       "includes": [
@@ -237,37 +312,37 @@
     },
     {
       "slug": "automotive-performance-marketing",
-      "name": "Paid Ads, Funnels & CRM",
-      "h1": "Paid Ads, Funnels & CRM for Automotive Businesses in Saudi Arabia",
-      "title": "Automotive Performance Marketing in Riyadh: Paid Ads, Funnels & CRM",
-      "metaDescription": "Creative-led paid ads on Snapchat, TikTok, Meta and Google, with qualified lead capture, CRM, dashboards and follow-up content for car care centres, dealerships and automotive brands.",
-      "cardText": "Creative-led paid ads, qualified lead capture, CRM, dashboards and follow-up that turns enquiries into sales.",
-      "answer": "BX Media Automotive runs performance marketing for automotive businesses in Saudi Arabia: creative-led paid campaigns on Snapchat, TikTok, Meta and Google, lead forms that qualify buyers, CRM and dashboard setup, and bottom-of-funnel follow-up videos that help sales teams convert leads into booked jobs, test drives and sales. Because the same team produces the ads, creative is tested and refreshed every month.",
+      "name": "Landing Pages, Lead Flows & Paid Ads",
+      "h1": "Landing Pages, Lead Flows and Paid Ads for Automotive Brands in Saudi Arabia",
+      "title": "Automotive Landing Pages, Lead Flows & Paid Ads in Riyadh",
+      "metaDescription": "We connect automotive content to the customer journey: landing pages, lead and booking flows, paid ads on Snapchat, TikTok, Meta and Google, CRM and reporting.",
+      "cardText": "Landing pages, lead and booking flows, paid ads and reporting that connect the content to the business.",
+      "answer": "BX Media Automotive connects automotive content to the customer journey in Saudi Arabia: landing pages, lead and booking flows, paid ads on Snapchat, TikTok, Meta and Google, CRM setup and performance reporting. Because the same team produces the content, what the numbers show goes straight into the next shoot.",
       "interest": "performance",
       "includes": [
         [
-          "Creative-led campaigns",
-          "Ads built around the creative, because AI ad platforms now choose the audience from the ad itself. New concepts every month, shot by our own crew."
+          "Landing pages",
+          "Pages built around each campaign and model, so the click from a film lands somewhere that converts."
         ],
         [
-          "Snapchat, TikTok, Meta and Google",
-          "Campaigns on the platforms Saudi car buyers use most, with budgets that follow cost per booked job, not audience size."
+          "Lead and booking flows",
+          "Forms and WhatsApp flows that ask the right questions and route each lead to the right person."
         ],
         [
-          "Qualified lead capture",
-          "Instant forms and click-to-WhatsApp flows that ask for the car, the service or model, and the timing, so your team calls buyers, not browsers."
+          "Paid ads and content rollout",
+          "Campaigns on Snapchat, TikTok, Meta and Google, with budgets that follow cost per booked job, not audience size."
         ],
         [
-          "CRM and dashboards",
-          "We connect leads to your CRM (or set one up) and build a dashboard from ad spend to booked revenue, by platform and by creative."
+          "CRM and reporting",
+          "Leads connected to your CRM, and a dashboard that runs from ad spend to booked revenue."
         ],
         [
-          "Follow-up content library",
-          "Price explainers, walkthroughs, comparisons and owner stories that your sales team sends to undecided leads over the following weeks."
+          "Follow-up content",
+          "Price explainers, walkthroughs and comparisons your sales team sends to customers who are still deciding."
         ],
         [
-          "Conversion feedback",
-          "Qualified, booked and sold events sent back to the ad platforms, so their AI learns what a real buyer looks like."
+          "Automation behind the scenes",
+          "Lead handling, reminders and reporting that run automatically, so nothing waits on a spreadsheet."
         ]
       ],
       "process": [
@@ -314,7 +389,7 @@
           "No. We also run campaigns for dealerships, distributors and automotive brands. The system is the same: creative-led ads, qualified capture, CRM and follow-up, adapted to test drives and sales."
         ]
       ],
-      "intro": "Ads that find the right buyers, a system that qualifies them, and follow-up content that turns them into booked jobs and sales. Measured on what you sell, not on clicks.",
+      "intro": "The film is where the customer journey starts. We connect it to the landing pages, lead and booking flows, paid ads and reporting around it, then measure and keep improving.",
       "insights": [
         "creative-is-the-new-targeting",
         "qualified-leads-car-care-crm-follow-up",
@@ -455,7 +530,7 @@
   "faqs": [
     [
       "What do you produce?",
-      "Cinematic videos, social media content and creator campaigns, made for the automotive world: car brands, dealerships, car care centres, aftermarket brands and motorsport."
+      "Commercials, brand films, launch and event coverage, car photography, documentaries and social content for the automotive world: car brands, dealerships, car care centres, aftermarket brands and motorsport. We also handle post-production, and connect the content to landing pages, lead flows and paid ads."
     ],
     [
       "Which brands have you worked with?",
@@ -471,7 +546,7 @@
     ],
     [
       "How do we get started?",
-      "Send a brief through the form below or message us on WhatsApp at +966 55 796 9551. We reply within 24 hours with a tailored content roadmap."
+      "Start a project through the form below or message us on WhatsApp at +966 55 796 9551. We reply within 24 hours with a tailored plan."
     ]
   ],
   "showreel": {
@@ -485,24 +560,24 @@
   },
   "carCare": {
     "path": "car-care-marketing",
-    "eyebrow": "Car Care Growth",
-    "title": "Marketing Agency for Car Care & Detailing Centres in Riyadh",
-    "h1": "Marketing for Car Care & Detailing Centres in Riyadh and Saudi Arabia",
-    "metaDescription": "Paid ads, creative, CRM and follow-up for detailing, PPF, ceramic coating and tint centres in Riyadh and Saudi Arabia. Measured on booked jobs, not likes.",
-    "lead": "Creative that stops the scroll, ads that reach the right car owners, and a follow-up system that turns enquiries into booked PPF, ceramic and tint jobs. We are measured on booked jobs, not likes.",
-    "answer": "BX Media Automotive is a Riyadh-based marketing and production partner for car care centres in Saudi Arabia: detailing studios, paint protection film (PPF), ceramic coating, tint and service centres. We produce the video content in your centre, run creative-led paid ads on Snapchat, TikTok, Instagram and Google, qualify leads with the right questions, set up your CRM and dashboards, and build the follow-up videos your team sends until the customer books.",
+    "eyebrow": "Car Care Centres",
+    "title": "Video Content and Growth for Car Care & Detailing Centres in Riyadh",
+    "h1": "Video Content and Growth for Car Care & Detailing Centres in Riyadh",
+    "metaDescription": "Video production, paid ads, lead follow-up and reporting for detailing, PPF, ceramic coating and tint centres in Riyadh and Saudi Arabia. Measured on booked jobs.",
+    "lead": "Cinematic content filmed in your centre, ads that reach the right car owners, and a follow-up system that turns enquiries into booked PPF, ceramic and tint jobs.",
+    "answer": "BX Media Automotive is an automotive video production and content agency in Riyadh that works with car care centres across Saudi Arabia: detailing studios, paint protection film (PPF), ceramic coating, tint and service centres. We film the work in your centre, run paid ads on Snapchat, TikTok, Instagram and Google, qualify leads, set up your CRM and reporting, and produce the follow-up videos your team sends until the customer books.",
     "problems": [
-      [
-        "Lots of leads, few bookings",
-        "Cheap form fills from people who were never going to pay for PPF or ceramic. We qualify before your team ever calls."
-      ],
       [
         "Content that looks like everyone else's",
         "Phone clips and stock edits don't justify a premium price. Our automotive crew films your work the way it deserves."
       ],
       [
+        "Lots of leads, few bookings",
+        "Cheap form fills from people who were never going to pay for PPF or ceramic. We qualify before your team ever calls."
+      ],
+      [
         "Leads go cold on WhatsApp",
-        "A price list and \"any update?\" don't close a SAR 10,000 job. A planned follow-up with useful videos does."
+        "A price list and \"any update?\" don't close a premium protection job. A planned follow-up with useful videos does."
       ],
       [
         "No idea what's really working",
@@ -628,11 +703,11 @@
   "results": {
     "path": "results",
     "eyebrow": "Results",
-    "title": "Results and How We Partner With Automotive Clients",
-    "h1": "Measured on Results, Not Reach",
-    "metaDescription": "How BX Media Automotive measures success with clients: qualified leads, booked jobs, test drives and sales, with shared dashboards, monthly reviews and creative built from real data.",
-    "lead": "Views and likes are a means, not the goal. With every client we agree what a result is (booked jobs, test drives, qualified enquiries or sales) and build the creative, the media and the follow-up around it.",
-    "answer": "BX Media Automotive works as a growth partner for automotive businesses in Saudi Arabia. Instead of reporting reach and likes, we agree business results with each client, such as qualified leads, booked jobs, test drives and sales, connect the ad accounts to the client's CRM, share a live dashboard, and review results monthly to plan the next round of creative.",
+    "title": "Results and How We Partner With Automotive Brands",
+    "h1": "Connected to the Numbers That Move the Business",
+    "metaDescription": "How BX Media Automotive connects cinematic automotive content to business results: agreed goals, shared dashboards, monthly reviews and content shaped by real data.",
+    "lead": "Great automotive content is where we start, not where we stop. With every client we agree what a result is (booked jobs, test drives, qualified enquiries or sales) and connect the content to it, then measure and keep improving.",
+    "answer": "BX Media Automotive works as a long-term content partner for automotive brands in Saudi Arabia. With each client it agrees business results, such as qualified leads, booked jobs, test drives and sales, connects the content to the client's CRM, shares a live dashboard, and reviews results monthly to plan the next round of content.",
     "proofNote": "Some of our work you can see publicly. Most of our clients' sales numbers are private, so we share them the right way: on a call, with permission.",
     "kpis": [
       [
@@ -697,5 +772,131 @@
       ]
     ],
     "cases": []
+  },
+  "entity": {
+    "description": "BX Media Automotive is an automotive video production and content agency in Riyadh, Saudi Arabia. It produces commercials, brand films, car photography, social content and documentaries for car brands, dealerships, car care centres and motorsport organisers across the GCC, and connects that content to the landing pages, lead flows, paid ads and reporting that move the business.",
+    "short": "BX Media Automotive is an automotive video production and content agency in Riyadh, Saudi Arabia. Cinematic automotive content, connected to the numbers that move the business.",
+    "slogan": "Automotive stories, built to perform."
+  },
+  "about": [
+    "BX Media Automotive is an automotive video production and content agency in Riyadh, Saudi Arabia. We create cinematic content for automotive brands and link every frame to the moments that move the business: the first impression, the final decision, and every visit after.",
+    "Content is no longer just marketing. It is the first showroom. It starts the conversation, shapes the decision, and brings the customer back. Once it is connected to the systems behind it, it can perform, be measured, and keep improving.",
+    "We work with automotive brands that lead their markets and intend to stay there: dealers, distributors and service networks ready to rethink how customers find them, choose them and stay with them. We are not a production vendor. We are a long-term partner, embedded in our clients' growth. We study the full customer journey, find what holds it back, and fix it through craft, technology and data.",
+    "Most production houses stop at the final cut. That is where we start measuring. We plan, create, connect, and keep optimizing."
+  ],
+  "howWeWork": {
+    "eyebrow": "Services",
+    "heading": "How We Work",
+    "note": "Real cameras and real craft come first. Smart tools make them go further.",
+    "steps": [
+      {
+        "name": "Study",
+        "outcome": "We learn the brand, the customer and the numbers before we shoot.",
+        "tags": [
+          [
+            "Creative strategy"
+          ],
+          [
+            "Campaign concepts"
+          ],
+          [
+            "Content audit"
+          ],
+          [
+            "Customer journey review",
+            "/results/"
+          ]
+        ]
+      },
+      {
+        "name": "Create",
+        "outcome": "Cinematic production, on set and on location.",
+        "href": "/services/automotive-video-production/",
+        "tags": [
+          [
+            "Commercials",
+            "/services/automotive-video-production/"
+          ],
+          [
+            "Brand films",
+            "/services/automotive-video-production/"
+          ],
+          [
+            "Launches & events",
+            "/industries/motorsport-and-events/"
+          ],
+          [
+            "Car photography",
+            "/services/automotive-video-production/"
+          ],
+          [
+            "Social content",
+            "/services/automotive-social-media-management/"
+          ],
+          [
+            "Documentary",
+            "/work/arabgt-samf/"
+          ],
+          [
+            "Creator collaborations",
+            "/services/automotive-influencer-marketing/"
+          ]
+        ]
+      },
+      {
+        "name": "Finish",
+        "outcome": "Post-production built for every screen it will live on.",
+        "href": "/services/automotive-post-production/",
+        "tags": [
+          [
+            "Editing",
+            "/services/automotive-post-production/"
+          ],
+          [
+            "Color grading",
+            "/services/automotive-post-production/"
+          ],
+          [
+            "Sound design",
+            "/services/automotive-post-production/"
+          ],
+          [
+            "VFX & CGI",
+            "/services/automotive-post-production/"
+          ],
+          [
+            "AI-assisted versioning",
+            "/services/automotive-post-production/"
+          ],
+          [
+            "Cutdowns & formats",
+            "/services/automotive-post-production/"
+          ]
+        ]
+      },
+      {
+        "name": "Connect",
+        "outcome": "We link the content to the experience around it, then measure and improve.",
+        "href": "/services/automotive-performance-marketing/",
+        "tags": [
+          [
+            "Landing pages",
+            "/services/automotive-performance-marketing/"
+          ],
+          [
+            "Lead & booking flows",
+            "/services/automotive-performance-marketing/"
+          ],
+          [
+            "Paid ads & content rollout",
+            "/services/automotive-performance-marketing/"
+          ],
+          [
+            "Performance reporting",
+            "/services/automotive-performance-marketing/"
+          ]
+        ]
+      }
+    ]
   }
 }

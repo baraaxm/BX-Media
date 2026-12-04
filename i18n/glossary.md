@@ -15,6 +15,8 @@ how terms are translated, then re-translate what you want to change:
 - Everyday Saudi marketing words are welcome when they are what people actually say
   (الإعلانات الممولة، العملاء المحتملين، سناب شات). No heavy dialect.
 - Speak to the reader directly in the singular (أنت), and as "we" (نحن) for BX Media.
+- Never use the em dash. Use a comma, a full stop or a colon.
+- Keep any mention of AI low-key and practical. Never put it in a headline.
 
 ## Navigation and buttons
 
@@ -32,6 +34,8 @@ how terms are translated, then re-translate what you want to change:
 | Watch Showreel | شاهد ريل أعمالنا |
 | View Project | شاهد المشروع |
 | Learn more | اعرف المزيد |
+| Start a project | ابدأ مشروعك |
+| How We Work | كيف نعمل |
 
 ## Terms
 
@@ -62,6 +66,13 @@ how terms are translated, then re-translate what you want to change:
 | distributor | الوكيل / الموزع |
 | motorsport | رياضة المحركات |
 | case study | دراسة حالة |
+| post-production | ما بعد الإنتاج |
+| color grading | تصحيح الألوان (Color Grading) |
+| car photography | تصوير السيارات الفوتوغرافي |
+| commercial (ad film) | إعلان تجاري |
+| documentary | فيلم وثائقي |
+| creator collaborations | التعاون مع صناع المحتوى |
+| landing page | صفحة هبوط |
 | brief | تفاصيل المشروع |
 | retainer | باقة شهرية |
 | Riyadh | الرياض |

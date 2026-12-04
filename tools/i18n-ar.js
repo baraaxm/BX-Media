@@ -167,8 +167,13 @@ function ldScripts(root) {
   return out;
 }
 
+// The Organization node defines who BX Media Automotive is. It stays exactly
+// the same on Arabic pages, so search engines see one consistent entity.
+const ORG_ID = "https://bx.media/#org";
+
 function ldStrings(obj, fn, ctx = {}) {
   if (Array.isArray(obj)) return obj.map((v) => ldStrings(v, fn, ctx));
+  if (obj && typeof obj === "object" && obj["@id"] === ORG_ID) return obj;
   if (obj && typeof obj === "object") {
     const types = [].concat(obj["@type"] || []);
     const isOrg = types.includes("Organization");
@@ -319,6 +324,7 @@ function translatePage(html, lookup, arUrl, domain, p) {
     let out = ldStrings(data, (v) => (notWords(v) ? v : lookup(v)));
     const fixUrls = (o) => {
       if (Array.isArray(o)) return o.map(fixUrls);
+      if (o && typeof o === "object" && o["@id"] === ORG_ID) return o;
       if (o && typeof o === "object") {
         const r = {};
         for (const [k, v] of Object.entries(o)) {
@@ -389,7 +395,7 @@ function buildArabic({ root, pages, domain }) {
   const lookup = (text) => {
     const e = lookupKey(text);
     if (!e) throw new Error(`Missing translation: ${norm(text).slice(0, 80)}`);
-    return e.ar;
+    return e.ar.replace(/\s*\u2014\s*/g, "، ");
   };
   for (const f of pages) {
     const p = fileToPath(f);
